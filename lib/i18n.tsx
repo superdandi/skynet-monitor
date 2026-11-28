@@ -30,6 +30,7 @@ const messages = {
       liveFeed: "LIVE FEED",
       language: "LANG",
       judgmentDay: "JUDGMENT DAY",
+      switchboard: "← SWITCHBOARD",
     },
     stats: {
       criticalThreats: "CRIT THREATS",
@@ -154,6 +155,7 @@ const messages = {
       liveFeed: "FLUJO EN VIVO",
       language: "IDIOMA",
       judgmentDay: "JUICIO FINAL",
+      switchboard: "← CONMUTADOR",
     },
     stats: {
       criticalThreats: "AMENAZAS CRIT",
@@ -278,6 +280,7 @@ const messages = {
       liveFeed: "FLUX DIRECT",
       language: "LANGUE",
       judgmentDay: "JOUR DU JUGEMENT",
+      switchboard: "← COMMUTATEUR",
     },
     stats: {
       criticalThreats: "MENACES CRIT",

@@ -276,6 +276,12 @@ export function SkynetDashboard({ data, locale, onLocaleChange }: SkynetDashboar
           <span className="ml-auto text-xs text-green-700">
             {t("top.dataset")}: {data.lastUpdated}
           </span>
+          <a
+            href="https://superdandi.github.io/skynet-hub/"
+            className="text-xs text-green-700 underline decoration-green-900 hover:text-green-300"
+          >
+            {t("top.switchboard")}
+          </a>
           <span className="text-xs text-red-400 blink-slow">● {t("top.liveFeed")}</span>
           {meta?.judgmentDay && (
             <span className="text-xs text-yellow-400 font-bold">
