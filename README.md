@@ -86,7 +86,9 @@ Live: https://superdandi.github.io/skynet-monitor/
 `Scrape & Deploy` is the automated pipeline (every 6 hours, plus manual
 dispatch). It scrapes, commits changed data, builds with the repository base
 path, then uploads and publishes a Pages artifact via the official
-`deploy-pages` action. The site's Pages source is set to **GitHub Actions**, so
+`deploy-pages` action. The build checks out `main` when its step starts so it
+includes the data commit made seconds earlier by the scrape job. The site's
+Pages source is set to **GitHub Actions**, so
 pushes to the `gh-pages` branch are not published — artifact deployment is the
 only path that reaches the live URL.
 

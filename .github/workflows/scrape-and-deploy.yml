@@ -61,7 +61,11 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      # Checkout main at step time so the build includes the commit the
+      # scrape job just pushed, not the SHA that started the workflow.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Install Node
         uses: actions/setup-node@v4
