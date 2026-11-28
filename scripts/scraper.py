@@ -5,18 +5,21 @@ Fetches AI security news and market data from public sources,
 computes P(SKYNET) scores per company, and writes dashboard.json.
 
 Sources:
-  - The Hacker News RSS
-  - BleepingComputer RSS
+  - 7 security RSS feeds (Hacker News, BleepingComputer, Ars Technica,
+    The Register, Schneier, Threatpost, CyberScoop)
+  - OSV.dev vulnerability API for AI/ML packages
   - HackerNews API (search for AI/security stories)
 
 Output: public/data/dashboard.json (compatible with SkynetData interface)
 """
 
+import hashlib
 import json
 import os
 import re
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -209,10 +212,50 @@ SEVERITY = {
 RSS_FEEDS = [
     "https://feeds.feedburner.com/TheHackersNews",
     "https://www.bleepingcomputer.com/feed/",
-    "https://krebsonsecurity.com/feed/",
+    "https://feeds.arstechnica.com/arstechnica/index",
+    "https://www.theregister.com/security/headlines.atom",
+    "https://www.schneier.com/feed/atom/",
+    "https://threatpost.com/feed/",
+    "https://cyberscoop.com/feed/",
 ]
 
+OSV_PACKAGES = [
+    {"name": "torch", "ecosystem": "PyPI"},
+    {"name": "tensorflow", "ecosystem": "PyPI"},
+    {"name": "transformers", "ecosystem": "PyPI"},
+    {"name": "langchain", "ecosystem": "PyPI"},
+    {"name": "openai", "ecosystem": "PyPI"},
+    {"name": "anthropic", "ecosystem": "PyPI"},
+    {"name": "mlflow", "ecosystem": "PyPI"},
+]
+
+AI_KEYWORDS = [
+    "ai", "artificial intelligence", "generative ai", "llm", "machine learning",
+    "ai agent", "ai model", "ai chatbot", "neural network", "hugging face",
+    "openai", "chatgpt", "gpt", "anthropic", "claude", "deepmind", "gemini",
+    "meta ai", "llama", "xai", "grok", "mistral", "glm", "zhipu", "moonshot",
+    "pytorch", "torch", "tensorflow", "transformers", "langchain", "mlflow",
+]
+
+NOISE_BLOCKERS = [
+    "opinion", "editorial", "podcast", "webinar", "roundup", "sponsored",
+    "horror story", "essay", "my talk at", "talk at",
+]
+
+AI_PATTERNS = [re.compile(r"\b" + re.escape(kw) + r"\b", re.I) for kw in AI_KEYWORDS]
+
 HN_SEARCH_URL = "https://hn.algolia.com/api/v1/search"
+
+
+def _local(tag: str) -> str:
+    return tag.rsplit("}", 1)[-1]
+
+
+def _entry_text(entry, *names: str) -> str:
+    for element in entry.iter():
+        if _local(element.tag) in names and element.text:
+            return element.text.strip()
+    return ""
 
 
 async def fetch_rss(url: str, client: httpx.AsyncClient) -> list[dict]:
@@ -225,15 +268,47 @@ async def fetch_rss(url: str, client: httpx.AsyncClient) -> list[dict]:
     items = []
     try:
         root = ElementTree.fromstring(resp.content)
-        ns = {"atom": "http://www.w3.org/2005/Atom"}
-        for entry in root.iter("item"):
-            title = entry.findtext("title", "")
-            link = entry.findtext("link", "")
-            desc = entry.findtext("description", "")
-            pub_date = entry.findtext("pubDate", "")
-            items.append({"title": title, "link": link, "description": desc, "date": pub_date})
+        for entry in [e for e in root.iter() if _local(e.tag) in ("item", "entry")]:
+            title = _entry_text(entry, "title")
+            link = _entry_text(entry, "link")
+            if not link:
+                for element in entry.iter():
+                    if _local(element.tag) == "link" and element.get("href"):
+                        link = element.get("href")
+                        break
+            desc = _entry_text(entry, "description", "summary", "encoded")
+            pub_date = _entry_text(entry, "pubDate", "published", "updated", "date")
+            if title:
+                items.append({"title": title, "link": link, "description": desc, "date": pub_date})
     except Exception:
         pass
+    return items
+
+
+async def fetch_osv(client: httpx.AsyncClient) -> list[dict]:
+    """Recent AI/ML package advisories from OSV.dev (no API key needed)."""
+    cutoff = datetime.now(timezone.utc) - timedelta(days=30)
+    items: list[dict] = []
+    for pkg in OSV_PACKAGES:
+        try:
+            resp = await client.post(
+                "https://api.osv.dev/v1/query",
+                json={"package": pkg},
+                timeout=15.0,
+            )
+            resp.raise_for_status()
+            for vuln in resp.json().get("vulns", [])[:20]:
+                modified = vuln.get("modified", "")
+                if modified and datetime.fromisoformat(modified.replace("Z", "+00:00")) < cutoff:
+                    continue
+                items.append({
+                    "title": f"CVE: {vuln.get('id')} - {vuln.get('summary') or 'vulnerability'}",
+                    "link": (vuln.get("references") or [{}])[0].get("url", ""),
+                    "description": vuln.get("details") or vuln.get("summary") or "",
+                    "date": modified,
+                })
+        except Exception:
+            continue
     return items
 
 
@@ -276,7 +351,10 @@ def parse_date(date_str: str) -> str:
             return datetime.strptime(date_str.strip(), pattern).strftime("%Y-%m-%d")
         except ValueError:
             continue
-    return datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    try:
+        return parsedate_to_datetime(date_str.strip()).strftime("%Y-%m-%d")
+    except Exception:
+        return datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
 
 def classify_news_item(item: dict) -> dict | None:
@@ -284,12 +362,13 @@ def classify_news_item(item: dict) -> dict | None:
     title = (item.get("title") or "") + " " + (item.get("description") or "")
     title_lower = title.lower()
 
-    ai_keywords = ["ai", "artificial intelligence", "llm", "machine learning", "neural", "model", "deep learning", "gpt",
-                    "claude", "gemini", "transformer"]
-    security_keywords = ["breach", "hack", "ransomware", "backdoor", "leak", "expose", "attack", "vulnerability",
-                         "zero-day", "malware", "security", "incident", "compromise"]
+    if any(blocker in title_lower for blocker in NOISE_BLOCKERS):
+        return None
 
-    has_ai = any(kw in title_lower for kw in ai_keywords)
+    security_keywords = ["breach", "hack", "ransomware", "backdoor", "leak", "expose", "attack", "vulnerability",
+                         "zero-day", "malware", "security", "incident", "compromise", "cve", "flaw", "exploit"]
+
+    has_ai = any(pattern.search(title) for pattern in AI_PATTERNS)
     has_security = any(kw in title_lower for kw in security_keywords)
 
     if not (has_ai and has_security):
@@ -309,7 +388,7 @@ def classify_news_item(item: dict) -> dict | None:
             break
 
     return {
-        "id": f"news-{abs(hash(title)) % 100000}",
+        "id": f"news-{hashlib.sha1(title.encode('utf-8')).hexdigest()[:8]}",
         "date": parse_date(item.get("date", "")),
         "title": (item.get("title") or "").strip()[:120],
         "content": ((item.get("description") or "").strip()[:280] or (item.get("title") or "").strip()[:280]),
@@ -328,13 +407,13 @@ def parse_valuation(val: str) -> float:
     """Convert '$852B', '$50M', etc to numeric."""
     if not val or val == "N/A":
         return 0
-    val = val.replace("$", "").replace(",", "")
+    val = val.replace("$", "").replace(",", "").upper()
     if val.endswith("B"):
-        return float(val[:-1]) * 1000
-    if val.endswith("M"):
         return float(val[:-1])
+    if val.endswith("M"):
+        return float(val[:-1]) / 1000
     if val.endswith("T"):
-        return float(val[:-1]) * 1_000_000
+        return float(val[:-1]) * 1000
     return float(val)
 
 
@@ -358,6 +437,29 @@ def compute_risk_level(prob: float) -> str:
     if prob >= 8:
         return "moderate"
     return "low"
+
+
+VALUATION_RE = re.compile(r"\$\s*(\d+(?:\.\d+)?)\s*(billion|bn|b|trillion|tn|t|million|m)\b", re.I)
+VALUATION_UNITS = {
+    "billion": "B", "bn": "B", "b": "B",
+    "trillion": "T", "tn": "T", "t": "T",
+    "million": "M", "m": "M",
+}
+
+
+def refresh_valuations(companies: list[dict], news: list[dict]) -> None:
+    """Update a company's valuation when a matching headline reports one."""
+    for company in companies:
+        for item in news:
+            if company["id"] not in item.get("tags", []):
+                continue
+            title = item["title"]
+            if not any(word in title.lower() for word in ("valuation", "valued", "worth")):
+                continue
+            match = VALUATION_RE.search(title)
+            if match:
+                company["valuation"] = f"${match.group(1)}{VALUATION_UNITS[match.group(2).lower()]}"
+            break
 
 
 # ---------------------------------------------------------------------------
@@ -433,6 +535,10 @@ async def main():
         all_items.extend(hn_items)
         print(f"[skynet] fetched {len(hn_items)} items from HackerNews", flush=True)
 
+        osv_items = await fetch_osv(client)
+        all_items.extend(osv_items)
+        print(f"[skynet] fetched {len(osv_items)} advisories from OSV.dev", flush=True)
+
     # Classify news
     news: list[dict] = []
     company_incidents: dict[str, list[str]] = {c["id"]: [] for c in COMPANIES}
@@ -464,7 +570,6 @@ async def main():
 
     # Build company data with computed scores
     now = datetime.now(timezone.utc)
-    total_valuation = 0
     companies_out: list[dict] = []
 
     for company in COMPANIES:
@@ -491,8 +596,6 @@ async def main():
         risk_level = compute_risk_level(new_prob)
 
         val = company["valuation"]
-        if val != "N/A":
-            total_valuation += parse_valuation(val)
 
         company_out = {
             "id": cid,
@@ -515,6 +618,10 @@ async def main():
 
     # Sort by probability descending
     companies_out.sort(key=lambda c: c["probability"], reverse=True)
+
+    # Refresh valuations from headlines, then rebuild the aggregate figure
+    refresh_valuations(companies_out, unique_news)
+    total_valuation = sum(parse_valuation(c["valuation"]) for c in companies_out)
 
     # Build total valuation string
     if total_valuation >= 1000:

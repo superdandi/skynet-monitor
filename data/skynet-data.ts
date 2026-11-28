@@ -1,5 +1,12 @@
 export interface SkynetData {
   lastUpdated: string
+  metadata: {
+    judgmentDay: string
+    totalValuation: string
+    status: string
+    threatVectors: string[]
+    totalNodes: number
+  }
   companies: Array<{
     id: string
     name: string
@@ -16,6 +23,7 @@ export interface SkynetData {
     statusMessage: string
     statusIcon: string
     statusColor: string
+    valuation?: string
     details: string
     fieldNotes: string[]
   }>
@@ -34,6 +42,7 @@ export interface SkynetData {
     category: string
     impact: string
     views: number
+    tags?: string[]
   }>
   riskFactors: Array<{
     id: string
@@ -53,6 +62,13 @@ export interface SkynetData {
 // English data
 export const initialDataEn: SkynetData = {
   lastUpdated: "March 3, 2025",
+  metadata: {
+    judgmentDay: "LEVEL 1/4",
+    totalValuation: "N/A",
+    status: "ONLINE",
+    threatVectors: [],
+    totalNodes: 8,
+  },
   companies: [
     {
       id: "neuralink",

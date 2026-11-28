@@ -67,9 +67,43 @@ pnpm exec tsc --noEmit
 - Use motion sparingly: cursor blink, scanline, redaction, typewriter, subtle corruption.
 - Treat copy as part of the interface, not explanatory decoration.
 
+## Data Pipeline
+
+`scripts/scraper.py` writes `public/data/dashboard.json` from public sources:
+seven security RSS feeds (The Hacker News, BleepingComputer, Ars Technica,
+The Register, Schneier, Threatpost, CyberScoop), the HackerNews search API,
+and recent OSV.dev advisories for AI/ML packages. No API keys. Items must match
+both an AI term and an incident term; noise is dropped on sight. Company scores,
+judgment-day level, threat vectors, and valuations are recomputed each run.
+
+The feed is read by `app/page.tsx` from `NEXT_PUBLIC_DATA_URL` and polled by the
+dashboard. The fiction stays fictional; the headlines do not.
+
 ## Deployment
 
-The project is deployed from the repository through the existing GitHub/Vercel workflow.
+Live: https://superdandi.github.io/skynet-monitor/
+
+`Scrape & Deploy` is the automated pipeline (every 6 hours, plus manual
+dispatch). It scrapes, commits changed data, builds with the repository base
+path, then uploads and publishes a Pages artifact via the official
+`deploy-pages` action. The site's Pages source is set to **GitHub Actions**, so
+pushes to the `gh-pages` branch are not published — artifact deployment is the
+only path that reaches the live URL.
+
+`Deploy GitHub Pages` is manual-only. It exists for rebuilds without scraping
+and uses the same base path and data URL. It deliberately has no `push`
+trigger: two publishing workflows on one Pages site fight over the artifact,
+and the last writer wins.
+
+To run either pipeline locally:
+
+```bash
+pip install httpx beautifulsoup4 lxml
+python scripts/scraper.py
+NEXT_PUBLIC_BASE_PATH=/skynet-monitor \
+NEXT_PUBLIC_DATA_URL=/skynet-monitor/data/dashboard.json \
+pnpm build
+```
 
 The previous v0 project link is:
 

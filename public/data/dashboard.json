@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28 07:29 UTC",
+  "lastUpdated": "2026-11-28 18:31 UTC",
   "companies": [
     {
       "id": "openai",
@@ -385,10 +385,10 @@
   },
   "news": [
     {
-      "id": "news-13089",
-      "date": "2026-11-27",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "content": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements.\n\nThe previously undocumented incursion set, detail",
+      "id": "news-7708f9dc",
+      "date": "2026-11-28",
+      "title": "CVE: GHSA-63cw-57p8-fm3p - PyTorch Vulnerable to Remote Code Execution via Untrusted Checkpoint Files",
+      "content": "### Summary\n\nA vulnerability in PyTorch's `weights_only` unpickler allows an attacker to craft a malicious checkpoint file (`.pth`) that, when loaded with `torch.load(..., weights_only=True)`, can corrupt memory and potentially lead to arbitrary code execution.\n\n### Vulnerability",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -397,10 +397,22 @@
       ]
     },
     {
-      "id": "news-99689",
-      "date": "2026-11-27",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "content": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT.\n\nThe intrusion, according to eSentire, begins with a redirection to a bogus site for a snip",
+      "id": "news-1a41d08f",
+      "date": "2026-11-28",
+      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
+      "content": "## Summary\n\nMLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtain",
+      "category": "warning",
+      "impact": "Warning",
+      "views": 0,
+      "tags": [
+        "warning"
+      ]
+    },
+    {
+      "id": "news-18c3c369",
+      "date": "2026-11-28",
+      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
+      "content": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -409,7 +421,19 @@
       ]
     },
     {
-      "id": "news-7818",
+      "id": "news-729e9ae9",
+      "date": "2026-11-28",
+      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
+      "content": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-86232311",
       "date": "2026-11-27",
       "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
       "content": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment",
@@ -421,19 +445,7 @@
       ]
     },
     {
-      "id": "news-6901",
-      "date": "2026-11-27",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "content": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website.\n\n\"Evidence indicates that malicious files were generated not only when users downloade",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-69430",
+      "id": "news-88c7524c",
       "date": "2026-11-27",
       "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
       "content": "Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.\n\nThree of the attacks targeted critical infrastructure operators, and two ",
@@ -445,10 +457,10 @@
       ]
     },
     {
-      "id": "news-98277",
-      "date": "2026-11-27",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "content": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.\n\nThe proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL ",
+      "id": "news-d06c4648",
+      "date": "2026-11-26",
+      "title": "Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",
+      "content": "Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes",
       "category": "critical",
       "impact": "Critical",
       "views": 0,
@@ -457,10 +469,47 @@
       ]
     },
     {
-      "id": "news-74862",
-      "date": "2026-11-27",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "content": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
+      "id": "news-19ec1931",
+      "date": "2026-11-25",
+      "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
+      "content": "An unknown threat actor has been using artificial intelligence (AI)-driven offensive tooling in a campaign targeting Check Point Security Management servers, impacting 22 distinct organizations across the world.\n\nThe intrusion activity, tracked by GreyNoise under the moniker Grey",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-43cfb5e5",
+      "date": "2026-11-25",
+      "title": "Tracking Incidents of Hacking Using AI Tools",
+      "content": "<p>Daniel Meissler is <a href=\"https://newsletter.danielmiessler.com/p/whos-hacking-with-ai\">tracking</a> incidents of AI-enhanced hacking, and the offensive harnesses the hackers are using.</p>",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-35a30f00",
+      "date": "2026-11-24",
+      "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
+      "content": "OpenAI and Cisco have teamed up to launch Shirudo (meaning \"shield\" in Japanese), an open-source Linux runtime that allows artificial intelligence (AI) agents to defend systems without downtime.\n\n\"It lets agents write dynamic eBPF controls to shield systems from exploits, giving ",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-015f8988",
+      "date": "2026-11-24",
+      "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
+      "content": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two flaws impacting N-able MailAssure and MONAI Label to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe critical vulnerabilities are listed below -\n\n\n",
       "category": "critical",
       "impact": "Critical",
       "views": 0,
@@ -469,10 +518,10 @@
       ]
     },
     {
-      "id": "news-55183",
-      "date": "2026-11-27",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "content": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. ",
+      "id": "news-da5ee4e0",
+      "date": "2026-11-24",
+      "title": "An AI coding agent, a browser, and a Mac tool found a financial firm's access key in under 6 minutes",
+      "content": "No sophisticated malware or attack framework required",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -481,10 +530,10 @@
       ]
     },
     {
-      "id": "news-87695",
-      "date": "2026-11-27",
-      "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-      "content": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
+      "id": "news-4b782936",
+      "date": "2026-11-24",
+      "title": "European Commission confirms personal data stolen in AI-assisted cyberattack",
+      "content": "EU Academy names and email addresses exposed, with users warned via website notice rather than contacted directly",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -493,10 +542,10 @@
       ]
     },
     {
-      "id": "news-21337",
-      "date": "2026-11-26",
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "content": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025.\n\n\"These are rea",
+      "id": "news-94a5ed92",
+      "date": "2026-11-24",
+      "title": "UK cyber agency, threat companies tracking rise in AI-assisted hacks",
+      "content": "<p>The National Cyber Security Centre said it is observing a “marked” increase in such attacks across sectors, as threat actors increasingly delegate to machines.</p>\n<p>The post <a href=\"https://cyberscoop.com/uk-ncsc-ai-assisted-cyberattacks/\">UK cyber agency, threat companies ",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -505,63 +554,15 @@
       ]
     },
     {
-      "id": "news-72474",
-      "date": "2026-11-26",
-      "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
-      "content": "Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about.\n\nAt Push Security, we measure this as breakthroug",
+      "id": "news-fbd6c503",
+      "date": "2026-11-23",
+      "title": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
+      "content": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in the country.\n\nThis unsanctioned activity has resulted in una",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
       "tags": [
         "moderate"
-      ]
-    },
-    {
-      "id": "news-51740",
-      "date": "2026-11-26",
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "content": "Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed.\n\n\"While we t",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
-      ]
-    },
-    {
-      "id": "news-7479",
-      "date": "2026-11-26",
-      "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "content": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild.\n\nThe vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions.",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-58349",
-      "date": "2026-11-26",
-      "title": "13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps",
-      "content": "Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment.\n\n\"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls,\" Socket ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-39891",
-      "date": "2026-11-26",
-      "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-      "content": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
       ]
     }
   ],
@@ -630,7 +631,7 @@
   ],
   "metadata": {
     "judgmentDay": "LEVEL 4/4",
-    "totalValuation": "$1808.0T",
+    "totalValuation": "$1.8T",
     "status": "DEGRADED",
     "threatVectors": [
       "AUTONOMOUS BREACH",
