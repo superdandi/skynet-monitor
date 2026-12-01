@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01 01:45 UTC",
+  "lastUpdated": "2026-12-01 21:28 UTC",
   "companies": [
     {
       "id": "openai",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 40,
+      "probability": 56,
       "trend": {
-        "value": 8,
+        "value": 16,
         "direction": "up"
       },
-      "riskLevel": "high",
+      "riskLevel": "critical",
       "riskFactors": 0,
-      "recentIncidents": 2,
+      "recentIncidents": 6,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -201,35 +201,35 @@
       {
         "name": "Mar",
         "openai": 576,
-        "anthropic": 320,
+        "anthropic": 448,
         "google-deepmind": 104,
         "meta-ai": 80
       },
       {
         "name": "Apr",
         "openai": 691,
-        "anthropic": 384,
+        "anthropic": 537,
         "google-deepmind": 124,
         "meta-ai": 96
       },
       {
         "name": "May",
         "openai": 806,
-        "anthropic": 448,
+        "anthropic": 627,
         "google-deepmind": 145,
         "meta-ai": 112
       },
       {
         "name": "Jun",
         "openai": 921,
-        "anthropic": 512,
+        "anthropic": 716,
         "google-deepmind": 166,
         "meta-ai": 128
       },
       {
         "name": "Jul",
         "openai": 1036,
-        "anthropic": 576,
+        "anthropic": 806,
         "google-deepmind": 187,
         "meta-ai": 144
       }
@@ -238,35 +238,35 @@
       {
         "name": "Mar",
         "openai": 518,
-        "anthropic": 288,
+        "anthropic": 403,
         "google-deepmind": 93,
         "meta-ai": 72
       },
       {
         "name": "Apr",
         "openai": 619,
-        "anthropic": 344,
+        "anthropic": 481,
         "google-deepmind": 111,
         "meta-ai": 86
       },
       {
         "name": "May",
         "openai": 720,
-        "anthropic": 400,
+        "anthropic": 560,
         "google-deepmind": 130,
         "meta-ai": 100
       },
       {
         "name": "Jun",
         "openai": 820,
-        "anthropic": 456,
+        "anthropic": 638,
         "google-deepmind": 148,
         "meta-ai": 114
       },
       {
         "name": "Jul",
         "openai": 921,
-        "anthropic": 512,
+        "anthropic": 716,
         "google-deepmind": 166,
         "meta-ai": 128
       }
@@ -275,35 +275,35 @@
       {
         "name": "Mar",
         "openai": 288,
-        "anthropic": 160,
+        "anthropic": 224,
         "google-deepmind": 52,
         "meta-ai": 40
       },
       {
         "name": "Apr",
         "openai": 374,
-        "anthropic": 208,
+        "anthropic": 291,
         "google-deepmind": 67,
         "meta-ai": 52
       },
       {
         "name": "May",
         "openai": 460,
-        "anthropic": 256,
+        "anthropic": 358,
         "google-deepmind": 83,
         "meta-ai": 64
       },
       {
         "name": "Jun",
         "openai": 547,
-        "anthropic": 304,
+        "anthropic": 425,
         "google-deepmind": 98,
         "meta-ai": 76
       },
       {
         "name": "Jul",
         "openai": 633,
-        "anthropic": 352,
+        "anthropic": 492,
         "google-deepmind": 114,
         "meta-ai": 88
       }
@@ -312,35 +312,35 @@
       {
         "name": "Mar",
         "openai": 432,
-        "anthropic": 240,
+        "anthropic": 336,
         "google-deepmind": 78,
         "meta-ai": 60
       },
       {
         "name": "Apr",
         "openai": 532,
-        "anthropic": 296,
+        "anthropic": 414,
         "google-deepmind": 96,
         "meta-ai": 74
       },
       {
         "name": "May",
         "openai": 633,
-        "anthropic": 352,
+        "anthropic": 492,
         "google-deepmind": 114,
         "meta-ai": 88
       },
       {
         "name": "Jun",
         "openai": 734,
-        "anthropic": 408,
+        "anthropic": 571,
         "google-deepmind": 132,
         "meta-ai": 102
       },
       {
         "name": "Jul",
         "openai": 835,
-        "anthropic": 464,
+        "anthropic": 649,
         "google-deepmind": 150,
         "meta-ai": 116
       }
@@ -385,10 +385,10 @@
   },
   "news": [
     {
-      "id": "news-e1f8bb25",
+      "id": "news-57127dc7",
       "date": "2026-12-01",
-      "title": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
-      "content": "<p>The AI company’s quantum research weakens the math behind two encryption standards only slightly, and the company says there is no real-world risk to today's security.</p>\n<p>The post <a href=\"https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/\">Anthropic",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "content": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\n\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who ",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -398,10 +398,24 @@
       ]
     },
     {
-      "id": "news-7708f9dc",
+      "id": "news-7131a9b3",
       "date": "2026-12-01",
-      "title": "CVE: GHSA-63cw-57p8-fm3p - PyTorch Vulnerable to Remote Code Execution via Untrusted Checkpoint Files",
-      "content": "### Summary\n\nA vulnerability in PyTorch's `weights_only` unpickler allows an attacker to craft a malicious checkpoint file (`.pth`) that, when loaded with `torch.load(..., weights_only=True)`, can corrupt memory and potentially lead to arbitrary code execution.\n\n### Vulnerability",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "content": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.\n\nAfter one approval from the developer, a later update to that kit could send",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "anthropic",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-9abf07b8",
+      "date": "2026-12-01",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "content": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.\n\nSoftware supply chain security compan",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -410,46 +424,10 @@
       ]
     },
     {
-      "id": "news-1a41d08f",
+      "id": "news-10eeef63",
       "date": "2026-12-01",
-      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
-      "content": "## Summary\n\nMLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtain",
-      "category": "warning",
-      "impact": "Warning",
-      "views": 0,
-      "tags": [
-        "warning"
-      ]
-    },
-    {
-      "id": "news-18c3c369",
-      "date": "2026-12-01",
-      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
-      "content": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-729e9ae9",
-      "date": "2026-12-01",
-      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
-      "content": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-46224a56",
-      "date": "2026-11-30",
-      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-      "content": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.\n\nThe demonstration, detailed by CertiK, aims to subvert th",
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "content": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn controlled lab tests published late last week, two security teams separately got",
       "category": "critical",
       "impact": "Critical",
       "views": 0,
@@ -458,82 +436,22 @@
       ]
     },
     {
-      "id": "news-e8c29d41",
-      "date": "2026-11-30",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "content": "China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors.\n\n\"The platform and",
-      "category": "moderate",
-      "impact": "Moderate",
+      "id": "news-0ed784cf",
+      "date": "2026-12-01",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "content": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.\n\nGlobal Affairs Canada, the country's foreign ministry, too",
+      "category": "critical",
+      "impact": "Critical",
       "views": 0,
       "tags": [
-        "moderate"
+        "critical"
       ]
     },
     {
-      "id": "news-baefd41b",
-      "date": "2026-11-30",
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "content": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.\n\nThe findings, detailed by CloudSEK aft",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-67f1adb6",
-      "date": "2026-11-30",
-      "title": "AI agents can cut security corners—and you wouldn’t even notice",
-      "content": "AI agents can inadvertently expose corporate credentials and circumvent security restrictions while carrying out routine employee requests. NordLayer examines two real-world incidents and explains why organizations need greater visibility into how AI agents perform their tasks. [",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-c7f0ea68",
-      "date": "2026-11-30",
-      "title": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
-      "content": "AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-bcc8c1e9",
-      "date": "2026-11-30",
-      "title": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
-      "content": "Suspected banking malware masquerades as a security product, too",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-7872a1bd",
-      "date": "2026-11-30",
-      "title": "Will AI Break Cryptography This Week?",
-      "content": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.t",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-f8c819d8",
-      "date": "2026-11-30",
-      "title": "Anthropic announces six-week delay for latest frontier model to address security",
-      "content": "<p>The delay gives researchers time to develop new protections, with CEO Dario Amodei said he could delay it further “if we are not satisfied with our safety and security progress by January.”</p>\n<p>The post <a href=\"https://cyberscoop.com/anthropic-delays-frontier-ai-model-safe",
+      "id": "news-7c584a02",
+      "date": "2026-12-01",
+      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "content": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.\n\nThe two schemes are the standards meant to keep data ",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -543,10 +461,10 @@
       ]
     },
     {
-      "id": "news-e0791075",
-      "date": "2026-11-30",
-      "title": "College Board limits services as it investigates security incident",
-      "content": "<p>The College Board is investigating a suspected cyberattack that may have involved ARTEX, while new account creation and its financial aid application remain temporarily unavailable.</p>\n<p>The post <a href=\"https://cyberscoop.com/college-board-data-breach-ai-tool-artex/\">Colle",
+      "id": "news-da33d3c2",
+      "date": "2026-12-01",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "content": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
       "category": "critical",
       "impact": "Critical",
       "views": 0,
@@ -555,14 +473,99 @@
       ]
     },
     {
-      "id": "news-55b4558f",
-      "date": "2026-11-29",
-      "title": "Cryptographers form review group in the midst of rumors over encryption discoveries",
-      "content": "<p> Cryptography Incident Review Group’s launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break.</p>\n<p>The post <a href=\"https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+      "id": "news-73f995ab",
+      "date": "2026-12-01",
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "content": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
       "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-3585ab67",
+      "date": "2026-12-01",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "content": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
+      "id": "news-cf38bb50",
+      "date": "2026-12-01",
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "content": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation att",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-0c24dc0e",
+      "date": "2026-12-01",
+      "title": "CISA warns of hackers using AI tools to target federal agencies",
+      "content": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-d53554f4",
+      "date": "2026-12-01",
+      "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+      "content": "Uncle Sam's alert follows similar disclosures from the UK and Canada",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-a208a9b7",
+      "date": "2026-12-01",
+      "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+      "content": "Import/export system used for firearms, military goods breached as yet another human explicitly points an AI tool at govt systems",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
+      "id": "news-8406e75f",
+      "date": "2026-12-01",
+      "title": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+      "content": "Government orders three security reviews but offers no timeline for restoring online services",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-cdcfaa11",
+      "date": "2026-12-01",
+      "title": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+      "content": "After feverish speculation, Anthropic reveals slower, more expensive way to attack NIST’s post-quantum standards",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "anthropic",
         "moderate"
       ]
     }
