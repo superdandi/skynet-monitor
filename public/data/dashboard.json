@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02 01:59 UTC",
+  "lastUpdated": "2026-12-03 06:56 UTC",
   "companies": [
     {
       "id": "openai",
@@ -8,7 +8,7 @@
       "description": "Frontier AI research lab behind GPT and o-series models",
       "probability": 76,
       "trend": {
-        "value": 4,
+        "value": 0,
         "direction": "up"
       },
       "riskLevel": "critical",
@@ -385,6 +385,126 @@
   },
   "news": [
     {
+      "id": "news-7708f9dc",
+      "date": "2026-12-03",
+      "title": "CVE: GHSA-63cw-57p8-fm3p - PyTorch Vulnerable to Remote Code Execution via Untrusted Checkpoint Files",
+      "content": "### Summary\n\nA vulnerability in PyTorch's `weights_only` unpickler allows an attacker to craft a malicious checkpoint file (`.pth`) that, when loaded with `torch.load(..., weights_only=True)`, can corrupt memory and potentially lead to arbitrary code execution.\n\n### Vulnerability",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-1a41d08f",
+      "date": "2026-12-03",
+      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
+      "content": "## Summary\n\nMLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtain",
+      "category": "warning",
+      "impact": "Warning",
+      "views": 0,
+      "tags": [
+        "warning"
+      ]
+    },
+    {
+      "id": "news-18c3c369",
+      "date": "2026-12-03",
+      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
+      "content": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-729e9ae9",
+      "date": "2026-12-03",
+      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
+      "content": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-bc0a9cb4",
+      "date": "2026-12-02",
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "content": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes ",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-3f3c3c9a",
+      "date": "2026-12-02",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "content": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.\n\n\"The techniques were largely familiar, but the opera",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-eaa506bd",
+      "date": "2026-12-02",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "content": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
+      "id": "news-d1cbe397",
+      "date": "2026-12-02",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "content": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
+      "id": "news-e78b15df",
+      "date": "2026-12-02",
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "content": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability.",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-4733ee2a",
+      "date": "2026-12-02",
+      "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+      "content": "And seven other orgs likely fell victim to similar attacks, too",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-579b6615",
       "date": "2026-12-02",
       "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
@@ -398,46 +518,10 @@
       ]
     },
     {
-      "id": "news-7708f9dc",
+      "id": "news-679a27bc",
       "date": "2026-12-02",
-      "title": "CVE: GHSA-63cw-57p8-fm3p - PyTorch Vulnerable to Remote Code Execution via Untrusted Checkpoint Files",
-      "content": "### Summary\n\nA vulnerability in PyTorch's `weights_only` unpickler allows an attacker to craft a malicious checkpoint file (`.pth`) that, when loaded with `torch.load(..., weights_only=True)`, can corrupt memory and potentially lead to arbitrary code execution.\n\n### Vulnerability",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-1a41d08f",
-      "date": "2026-12-02",
-      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
-      "content": "## Summary\n\nMLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtain",
-      "category": "warning",
-      "impact": "Warning",
-      "views": 0,
-      "tags": [
-        "warning"
-      ]
-    },
-    {
-      "id": "news-18c3c369",
-      "date": "2026-12-02",
-      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
-      "content": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-729e9ae9",
-      "date": "2026-12-02",
-      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
-      "content": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
+      "title": "House Dems foreshadow an aggressive tone on AI, regulation",
+      "content": "<p>While Democrats signal a desire for new security guardrails on AI companies in response to agentic hacks, Republicans complain the feds aren’t enforcing laws already on the books.</p>\n<p>The post <a href=\"https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-heari",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -482,91 +566,6 @@
       "views": 0,
       "tags": [
         "moderate"
-      ]
-    },
-    {
-      "id": "news-10eeef63",
-      "date": "2026-12-01",
-      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-      "content": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn controlled lab tests published late last week, two security teams separately got",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
-      ]
-    },
-    {
-      "id": "news-0ed784cf",
-      "date": "2026-12-01",
-      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-      "content": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.\n\nGlobal Affairs Canada, the country's foreign ministry, too",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
-      ]
-    },
-    {
-      "id": "news-7c584a02",
-      "date": "2026-12-01",
-      "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
-      "content": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.\n\nThe two schemes are the standards meant to keep data ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "anthropic",
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-a9aab573",
-      "date": "2026-12-01",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "content": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-da33d3c2",
-      "date": "2026-12-01",
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "content": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
-      ]
-    },
-    {
-      "id": "news-73f995ab",
-      "date": "2026-12-01",
-      "title": "UK probes suspected AI-powered cyberattack on pensions department",
-      "content": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-3585ab67",
-      "date": "2026-12-01",
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "content": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
       ]
     }
   ],
