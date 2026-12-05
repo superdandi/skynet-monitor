@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-05 07:23 UTC",
+  "lastUpdated": "2026-12-05 20:17 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 76,
+      "probability": 84,
       "trend": {
-        "value": 0,
+        "value": 8,
         "direction": "up"
       },
       "riskLevel": "critical",
       "riskFactors": 0,
-      "recentIncidents": 2,
+      "recentIncidents": 4,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 52,
+      "probability": 60,
       "trend": {
-        "value": 0,
+        "value": 8,
         "direction": "up"
       },
-      "riskLevel": "high",
+      "riskLevel": "critical",
       "riskFactors": 0,
-      "recentIncidents": 5,
+      "recentIncidents": 7,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -200,36 +200,36 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 608,
-        "anthropic": 416,
+        "openai": 672,
+        "anthropic": 480,
         "google-deepmind": 104,
         "meta-ai": 80
       },
       {
         "name": "Apr",
-        "openai": 729,
-        "anthropic": 499,
+        "openai": 806,
+        "anthropic": 576,
         "google-deepmind": 124,
         "meta-ai": 96
       },
       {
         "name": "May",
-        "openai": 851,
-        "anthropic": 582,
+        "openai": 940,
+        "anthropic": 672,
         "google-deepmind": 145,
         "meta-ai": 112
       },
       {
         "name": "Jun",
-        "openai": 972,
-        "anthropic": 665,
+        "openai": 1075,
+        "anthropic": 768,
         "google-deepmind": 166,
         "meta-ai": 128
       },
       {
         "name": "Jul",
-        "openai": 1094,
-        "anthropic": 748,
+        "openai": 1209,
+        "anthropic": 864,
         "google-deepmind": 187,
         "meta-ai": 144
       }
@@ -237,36 +237,36 @@
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 547,
-        "anthropic": 374,
+        "openai": 604,
+        "anthropic": 432,
         "google-deepmind": 93,
         "meta-ai": 72
       },
       {
         "name": "Apr",
-        "openai": 653,
-        "anthropic": 447,
+        "openai": 722,
+        "anthropic": 516,
         "google-deepmind": 111,
         "meta-ai": 86
       },
       {
         "name": "May",
-        "openai": 760,
-        "anthropic": 520,
+        "openai": 840,
+        "anthropic": 600,
         "google-deepmind": 130,
         "meta-ai": 100
       },
       {
         "name": "Jun",
-        "openai": 866,
-        "anthropic": 592,
+        "openai": 957,
+        "anthropic": 684,
         "google-deepmind": 148,
         "meta-ai": 114
       },
       {
         "name": "Jul",
-        "openai": 972,
-        "anthropic": 665,
+        "openai": 1075,
+        "anthropic": 768,
         "google-deepmind": 166,
         "meta-ai": 128
       }
@@ -274,36 +274,36 @@
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 304,
-        "anthropic": 208,
+        "openai": 336,
+        "anthropic": 240,
         "google-deepmind": 52,
         "meta-ai": 40
       },
       {
         "name": "Apr",
-        "openai": 395,
-        "anthropic": 270,
+        "openai": 436,
+        "anthropic": 312,
         "google-deepmind": 67,
         "meta-ai": 52
       },
       {
         "name": "May",
-        "openai": 486,
-        "anthropic": 332,
+        "openai": 537,
+        "anthropic": 384,
         "google-deepmind": 83,
         "meta-ai": 64
       },
       {
         "name": "Jun",
-        "openai": 577,
-        "anthropic": 395,
+        "openai": 638,
+        "anthropic": 456,
         "google-deepmind": 98,
         "meta-ai": 76
       },
       {
         "name": "Jul",
-        "openai": 668,
-        "anthropic": 457,
+        "openai": 739,
+        "anthropic": 528,
         "google-deepmind": 114,
         "meta-ai": 88
       }
@@ -311,36 +311,36 @@
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 456,
-        "anthropic": 312,
+        "openai": 504,
+        "anthropic": 360,
         "google-deepmind": 78,
         "meta-ai": 60
       },
       {
         "name": "Apr",
-        "openai": 562,
-        "anthropic": 384,
+        "openai": 621,
+        "anthropic": 444,
         "google-deepmind": 96,
         "meta-ai": 74
       },
       {
         "name": "May",
-        "openai": 668,
-        "anthropic": 457,
+        "openai": 739,
+        "anthropic": 528,
         "google-deepmind": 114,
         "meta-ai": 88
       },
       {
         "name": "Jun",
-        "openai": 775,
-        "anthropic": 530,
+        "openai": 856,
+        "anthropic": 612,
         "google-deepmind": 132,
         "meta-ai": 102
       },
       {
         "name": "Jul",
-        "openai": 881,
-        "anthropic": 603,
+        "openai": 974,
+        "anthropic": 696,
         "google-deepmind": 150,
         "meta-ai": 116
       }
@@ -384,6 +384,58 @@
     ]
   },
   "news": [
+    {
+      "id": "news-3a36e94f",
+      "date": "2026-12-05",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "content": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet reli",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "anthropic",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-464d686e",
+      "date": "2026-12-05",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "content": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.\n\nThe campaigns have been running since at least Oct",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
+      "id": "news-7167dd92",
+      "date": "2026-12-05",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "content": "Insights and innovations from the companies shaping what comes next\n\nFeaturing:\n\nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more so",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-336d541e",
+      "date": "2026-12-05",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "content": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "anthropic",
+        "moderate"
+      ]
+    },
     {
       "id": "news-1a41d08f",
       "date": "2026-12-05",
@@ -510,54 +562,6 @@
       "date": "2026-12-03",
       "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
       "content": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\n\nFrontier AI companies have privately disclosed discoveries that affect the security of ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-4bac5dbc",
-      "date": "2026-12-03",
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "content": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
-      ]
-    },
-    {
-      "id": "news-d24f6bd3",
-      "date": "2026-12-03",
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "content": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-bc0a9cb4",
-      "date": "2026-12-02",
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "content": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-3f3c3c9a",
-      "date": "2026-12-02",
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "content": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI.\n\n\"The techniques were largely familiar, but the opera",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
