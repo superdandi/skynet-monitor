@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06 07:10 UTC",
+  "lastUpdated": "2026-12-06 20:18 UTC",
   "companies": [
     {
       "id": "openai",
@@ -385,6 +385,18 @@
   },
   "news": [
     {
+      "id": "news-be217016",
+      "date": "2026-12-06",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "content": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-1a41d08f",
       "date": "2026-12-06",
       "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
@@ -555,18 +567,6 @@
       "views": 0,
       "tags": [
         "critical"
-      ]
-    },
-    {
-      "id": "news-12e2cd69",
-      "date": "2026-12-03",
-      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-      "content": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\n\nFrontier AI companies have privately disclosed discoveries that affect the security of ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
       ]
     }
   ],
