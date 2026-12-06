@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05 20:17 UTC",
+  "lastUpdated": "2026-12-06 07:10 UTC",
   "companies": [
     {
       "id": "openai",
@@ -8,7 +8,7 @@
       "description": "Frontier AI research lab behind GPT and o-series models",
       "probability": 84,
       "trend": {
-        "value": 8,
+        "value": 0,
         "direction": "up"
       },
       "riskLevel": "critical",
@@ -33,7 +33,7 @@
       "description": "AI safety company behind Claude models",
       "probability": 60,
       "trend": {
-        "value": 8,
+        "value": 0,
         "direction": "up"
       },
       "riskLevel": "critical",
@@ -385,6 +385,42 @@
   },
   "news": [
     {
+      "id": "news-1a41d08f",
+      "date": "2026-12-06",
+      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
+      "content": "## Summary\n\nMLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtain",
+      "category": "warning",
+      "impact": "Warning",
+      "views": 0,
+      "tags": [
+        "warning"
+      ]
+    },
+    {
+      "id": "news-18c3c369",
+      "date": "2026-12-06",
+      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
+      "content": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-729e9ae9",
+      "date": "2026-12-06",
+      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
+      "content": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-3a36e94f",
       "date": "2026-12-05",
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
@@ -433,42 +469,6 @@
       "tags": [
         "openai",
         "anthropic",
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-1a41d08f",
-      "date": "2026-12-05",
-      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
-      "content": "## Summary\n\nMLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtain",
-      "category": "warning",
-      "impact": "Warning",
-      "views": 0,
-      "tags": [
-        "warning"
-      ]
-    },
-    {
-      "id": "news-18c3c369",
-      "date": "2026-12-05",
-      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
-      "content": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-729e9ae9",
-      "date": "2026-12-05",
-      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
-      "content": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
         "moderate"
       ]
     },
