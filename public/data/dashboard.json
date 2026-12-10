@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-10 02:50 UTC",
+  "lastUpdated": "2026-12-10 22:21 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 76,
+      "probability": 80,
       "trend": {
-        "value": 0,
+        "value": 4,
         "direction": "up"
       },
       "riskLevel": "critical",
       "riskFactors": 0,
-      "recentIncidents": 2,
+      "recentIncidents": 3,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 44,
+      "probability": 40,
       "trend": {
         "value": 4,
         "direction": "down"
       },
       "riskLevel": "high",
       "riskFactors": 0,
-      "recentIncidents": 3,
+      "recentIncidents": 2,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -200,36 +200,36 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 608,
-        "anthropic": 352,
+        "openai": 640,
+        "anthropic": 320,
         "google-deepmind": 104,
         "meta-ai": 80
       },
       {
         "name": "Apr",
-        "openai": 729,
-        "anthropic": 422,
+        "openai": 768,
+        "anthropic": 384,
         "google-deepmind": 124,
         "meta-ai": 96
       },
       {
         "name": "May",
-        "openai": 851,
-        "anthropic": 492,
+        "openai": 896,
+        "anthropic": 448,
         "google-deepmind": 145,
         "meta-ai": 112
       },
       {
         "name": "Jun",
-        "openai": 972,
-        "anthropic": 563,
+        "openai": 1024,
+        "anthropic": 512,
         "google-deepmind": 166,
         "meta-ai": 128
       },
       {
         "name": "Jul",
-        "openai": 1094,
-        "anthropic": 633,
+        "openai": 1152,
+        "anthropic": 576,
         "google-deepmind": 187,
         "meta-ai": 144
       }
@@ -237,36 +237,36 @@
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 547,
-        "anthropic": 316,
+        "openai": 576,
+        "anthropic": 288,
         "google-deepmind": 93,
         "meta-ai": 72
       },
       {
         "name": "Apr",
-        "openai": 653,
-        "anthropic": 378,
+        "openai": 688,
+        "anthropic": 344,
         "google-deepmind": 111,
         "meta-ai": 86
       },
       {
         "name": "May",
-        "openai": 760,
-        "anthropic": 440,
+        "openai": 800,
+        "anthropic": 400,
         "google-deepmind": 130,
         "meta-ai": 100
       },
       {
         "name": "Jun",
-        "openai": 866,
-        "anthropic": 501,
+        "openai": 912,
+        "anthropic": 456,
         "google-deepmind": 148,
         "meta-ai": 114
       },
       {
         "name": "Jul",
-        "openai": 972,
-        "anthropic": 563,
+        "openai": 1024,
+        "anthropic": 512,
         "google-deepmind": 166,
         "meta-ai": 128
       }
@@ -274,36 +274,36 @@
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 304,
-        "anthropic": 176,
+        "openai": 320,
+        "anthropic": 160,
         "google-deepmind": 52,
         "meta-ai": 40
       },
       {
         "name": "Apr",
-        "openai": 395,
-        "anthropic": 228,
+        "openai": 416,
+        "anthropic": 208,
         "google-deepmind": 67,
         "meta-ai": 52
       },
       {
         "name": "May",
-        "openai": 486,
-        "anthropic": 281,
+        "openai": 512,
+        "anthropic": 256,
         "google-deepmind": 83,
         "meta-ai": 64
       },
       {
         "name": "Jun",
-        "openai": 577,
-        "anthropic": 334,
+        "openai": 608,
+        "anthropic": 304,
         "google-deepmind": 98,
         "meta-ai": 76
       },
       {
         "name": "Jul",
-        "openai": 668,
-        "anthropic": 387,
+        "openai": 704,
+        "anthropic": 352,
         "google-deepmind": 114,
         "meta-ai": 88
       }
@@ -311,36 +311,36 @@
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 456,
-        "anthropic": 264,
+        "openai": 480,
+        "anthropic": 240,
         "google-deepmind": 78,
         "meta-ai": 60
       },
       {
         "name": "Apr",
-        "openai": 562,
-        "anthropic": 325,
+        "openai": 592,
+        "anthropic": 296,
         "google-deepmind": 96,
         "meta-ai": 74
       },
       {
         "name": "May",
-        "openai": 668,
-        "anthropic": 387,
+        "openai": 704,
+        "anthropic": 352,
         "google-deepmind": 114,
         "meta-ai": 88
       },
       {
         "name": "Jun",
-        "openai": 775,
-        "anthropic": 448,
+        "openai": 816,
+        "anthropic": 408,
         "google-deepmind": 132,
         "meta-ai": 102
       },
       {
         "name": "Jul",
-        "openai": 881,
-        "anthropic": 510,
+        "openai": 928,
+        "anthropic": 464,
         "google-deepmind": 150,
         "meta-ai": 116
       }
@@ -385,6 +385,67 @@
   },
   "news": [
     {
+      "id": "news-4a6ecbf7",
+      "date": "2026-12-10",
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+      "content": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.\n\nThere’s also a strange gap between wh",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
+      "id": "news-e9135349",
+      "date": "2026-12-10",
+      "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+      "content": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.\n\nThe attacks work when an application serializes or parses dat",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-0790fe75",
+      "date": "2026-12-10",
+      "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+      "content": "Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.\n\n\"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command in",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-7c8c04d8",
+      "date": "2026-12-10",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "content": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.\n\nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Inter",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-500def8a",
+      "date": "2026-12-10",
+      "title": "Frontier AI agents keep mum about past indiscretions",
+      "content": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-c71a1482",
       "date": "2026-12-10",
       "title": "Nvidia blames ransomware gang's leak on third-party supplier",
@@ -394,6 +455,18 @@
       "views": 0,
       "tags": [
         "critical"
+      ]
+    },
+    {
+      "id": "news-ff7892ff",
+      "date": "2026-12-10",
+      "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+      "content": "<p>Three states, Maryland, Missouri and New Jersey, confirmed their unemployment system outages were due to cybersecurity incidents.</p>\n<p>The post <a href=\"https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/\">At least ",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
       ]
     },
     {
@@ -486,78 +559,6 @@
       "date": "2026-12-08",
       "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
       "content": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases t",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-76b8462c",
-      "date": "2026-12-08",
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "content": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-af3dfa5b",
-      "date": "2026-12-08",
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "content": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-203830fc",
-      "date": "2026-12-08",
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "content": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-6cb98711",
-      "date": "2026-12-08",
-      "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
-      "content": "Security biz insists customer data is safe, but questions remain over blanket license revocation",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-7a53ae97",
-      "date": "2026-12-08",
-      "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
-      "content": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
-      ]
-    },
-    {
-      "id": "news-bcef03a0",
-      "date": "2026-12-08",
-      "title": "Will AI Break Cryptography This Week?",
-      "content": "<p><a href=\"https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos\">Rumors</a> <a href=\"https://securityboulevard.com/2026/11/ai-cryptography-rumors-stir-security-concerns-as-experts-form-review-group/\">are</a> <a href=\"https://www.t",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
