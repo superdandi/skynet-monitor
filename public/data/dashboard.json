@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-16 08:27 UTC",
+  "lastUpdated": "2026-12-16 20:58 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 88,
+      "probability": 92,
       "trend": {
         "value": 4,
         "direction": "up"
       },
       "riskLevel": "critical",
       "riskFactors": 1,
-      "recentIncidents": 4,
+      "recentIncidents": 5,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 44,
+      "probability": 48,
       "trend": {
-        "value": 0,
+        "value": 4,
         "direction": "up"
       },
       "riskLevel": "high",
       "riskFactors": 1,
-      "recentIncidents": 2,
+      "recentIncidents": 3,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -200,36 +200,36 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 704,
-        "anthropic": 352,
+        "openai": 736,
+        "anthropic": 384,
         "google-deepmind": 168,
         "meta-ai": 80
       },
       {
         "name": "Apr",
-        "openai": 844,
-        "anthropic": 422,
+        "openai": 883,
+        "anthropic": 460,
         "google-deepmind": 201,
         "meta-ai": 96
       },
       {
         "name": "May",
-        "openai": 985,
-        "anthropic": 492,
+        "openai": 1030,
+        "anthropic": 537,
         "google-deepmind": 235,
         "meta-ai": 112
       },
       {
         "name": "Jun",
-        "openai": 1126,
-        "anthropic": 563,
+        "openai": 1177,
+        "anthropic": 614,
         "google-deepmind": 268,
         "meta-ai": 128
       },
       {
         "name": "Jul",
-        "openai": 1267,
-        "anthropic": 633,
+        "openai": 1324,
+        "anthropic": 691,
         "google-deepmind": 302,
         "meta-ai": 144
       }
@@ -237,36 +237,36 @@
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 633,
-        "anthropic": 316,
+        "openai": 662,
+        "anthropic": 345,
         "google-deepmind": 151,
         "meta-ai": 72
       },
       {
         "name": "Apr",
-        "openai": 756,
-        "anthropic": 378,
+        "openai": 791,
+        "anthropic": 412,
         "google-deepmind": 180,
         "meta-ai": 86
       },
       {
         "name": "May",
-        "openai": 880,
-        "anthropic": 440,
+        "openai": 920,
+        "anthropic": 480,
         "google-deepmind": 210,
         "meta-ai": 100
       },
       {
         "name": "Jun",
-        "openai": 1003,
-        "anthropic": 501,
+        "openai": 1048,
+        "anthropic": 547,
         "google-deepmind": 239,
         "meta-ai": 114
       },
       {
         "name": "Jul",
-        "openai": 1126,
-        "anthropic": 563,
+        "openai": 1177,
+        "anthropic": 614,
         "google-deepmind": 268,
         "meta-ai": 128
       }
@@ -274,36 +274,36 @@
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 352,
-        "anthropic": 176,
+        "openai": 368,
+        "anthropic": 192,
         "google-deepmind": 84,
         "meta-ai": 40
       },
       {
         "name": "Apr",
-        "openai": 457,
-        "anthropic": 228,
+        "openai": 478,
+        "anthropic": 249,
         "google-deepmind": 109,
         "meta-ai": 52
       },
       {
         "name": "May",
-        "openai": 563,
-        "anthropic": 281,
+        "openai": 588,
+        "anthropic": 307,
         "google-deepmind": 134,
         "meta-ai": 64
       },
       {
         "name": "Jun",
-        "openai": 668,
-        "anthropic": 334,
+        "openai": 699,
+        "anthropic": 364,
         "google-deepmind": 159,
         "meta-ai": 76
       },
       {
         "name": "Jul",
-        "openai": 774,
-        "anthropic": 387,
+        "openai": 809,
+        "anthropic": 422,
         "google-deepmind": 184,
         "meta-ai": 88
       }
@@ -311,36 +311,36 @@
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 528,
-        "anthropic": 264,
+        "openai": 552,
+        "anthropic": 288,
         "google-deepmind": 126,
         "meta-ai": 60
       },
       {
         "name": "Apr",
-        "openai": 651,
-        "anthropic": 325,
+        "openai": 680,
+        "anthropic": 355,
         "google-deepmind": 155,
         "meta-ai": 74
       },
       {
         "name": "May",
-        "openai": 774,
-        "anthropic": 387,
+        "openai": 809,
+        "anthropic": 422,
         "google-deepmind": 184,
         "meta-ai": 88
       },
       {
         "name": "Jun",
-        "openai": 897,
-        "anthropic": 448,
+        "openai": 938,
+        "anthropic": 489,
         "google-deepmind": 214,
         "meta-ai": 102
       },
       {
         "name": "Jul",
-        "openai": 1020,
-        "anthropic": 510,
+        "openai": 1067,
+        "anthropic": 556,
         "google-deepmind": 243,
         "meta-ai": 116
       }
@@ -385,6 +385,30 @@
   },
   "news": [
     {
+      "id": "news-4c79816a",
+      "date": "2026-12-16",
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "content": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-ef1ed445",
+      "date": "2026-12-16",
+      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+      "content": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-b6ff183e",
       "date": "2026-12-16",
       "title": "OpenAI floats a technique that makes exploits become more effective as they run",
@@ -398,6 +422,32 @@
       ]
     },
     {
+      "id": "news-78296d95",
+      "date": "2026-12-16",
+      "title": "Hacking the Law",
+      "content": "<p>In 2021 I first <a href=\"https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html\">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>\n<p>Someone <a href=\"https://lexifina.com/blog/sear",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-cafc47e4",
+      "date": "2026-12-16",
+      "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+      "content": "<p>The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.</p>\n<p>The post <a href=\"https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/\">Four states sued AI companies,",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "anthropic",
+        "moderate"
+      ]
+    },
+    {
       "id": "news-1a41d08f",
       "date": "2026-12-16",
       "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
@@ -407,30 +457,6 @@
       "views": 0,
       "tags": [
         "warning"
-      ]
-    },
-    {
-      "id": "news-18c3c369",
-      "date": "2026-12-16",
-      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
-      "content": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-729e9ae9",
-      "date": "2026-12-16",
-      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
-      "content": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
       ]
     },
     {
@@ -537,30 +563,6 @@
       "date": "2026-12-14",
       "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
       "content": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-7e1f804e",
-      "date": "2026-12-14",
-      "title": "Researchers baited AI agents with retro video games. It worked.",
-      "content": "<p> Tracebit planted six games in a mock AWS environment to distract AI agents during simulated cyberattacks. The gambit slowed them down, though some found ways to cheat.</p>\n<p>The post <a href=\"https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agen",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-b3e2c2ee",
-      "date": "2026-12-14",
-      "title": "The FCC must secure the nervous system of the AI age",
-      "content": "<p>Securing advanced chips means little if AI data centers rely on geopolitical competitors for the optical transceivers connecting them—and the FCC is right to consider restrictions.</p>\n<p>The post <a href=\"https://cyberscoop.com/fcc-chinese-optical-transceivers-ai-data-center-",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
