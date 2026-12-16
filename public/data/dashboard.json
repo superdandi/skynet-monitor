@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-15 13:49 UTC",
+  "lastUpdated": "2026-12-16 08:27 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 84,
+      "probability": 88,
       "trend": {
-        "value": 0,
+        "value": 4,
         "direction": "up"
       },
       "riskLevel": "critical",
       "riskFactors": 1,
-      "recentIncidents": 3,
+      "recentIncidents": 4,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -33,8 +33,8 @@
       "description": "AI safety company behind Claude models",
       "probability": 44,
       "trend": {
-        "value": 4,
-        "direction": "down"
+        "value": 0,
+        "direction": "up"
       },
       "riskLevel": "high",
       "riskFactors": 1,
@@ -200,35 +200,35 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 672,
+        "openai": 704,
         "anthropic": 352,
         "google-deepmind": 168,
         "meta-ai": 80
       },
       {
         "name": "Apr",
-        "openai": 806,
+        "openai": 844,
         "anthropic": 422,
         "google-deepmind": 201,
         "meta-ai": 96
       },
       {
         "name": "May",
-        "openai": 940,
+        "openai": 985,
         "anthropic": 492,
         "google-deepmind": 235,
         "meta-ai": 112
       },
       {
         "name": "Jun",
-        "openai": 1075,
+        "openai": 1126,
         "anthropic": 563,
         "google-deepmind": 268,
         "meta-ai": 128
       },
       {
         "name": "Jul",
-        "openai": 1209,
+        "openai": 1267,
         "anthropic": 633,
         "google-deepmind": 302,
         "meta-ai": 144
@@ -237,35 +237,35 @@
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 604,
+        "openai": 633,
         "anthropic": 316,
         "google-deepmind": 151,
         "meta-ai": 72
       },
       {
         "name": "Apr",
-        "openai": 722,
+        "openai": 756,
         "anthropic": 378,
         "google-deepmind": 180,
         "meta-ai": 86
       },
       {
         "name": "May",
-        "openai": 840,
+        "openai": 880,
         "anthropic": 440,
         "google-deepmind": 210,
         "meta-ai": 100
       },
       {
         "name": "Jun",
-        "openai": 957,
+        "openai": 1003,
         "anthropic": 501,
         "google-deepmind": 239,
         "meta-ai": 114
       },
       {
         "name": "Jul",
-        "openai": 1075,
+        "openai": 1126,
         "anthropic": 563,
         "google-deepmind": 268,
         "meta-ai": 128
@@ -274,35 +274,35 @@
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 336,
+        "openai": 352,
         "anthropic": 176,
         "google-deepmind": 84,
         "meta-ai": 40
       },
       {
         "name": "Apr",
-        "openai": 436,
+        "openai": 457,
         "anthropic": 228,
         "google-deepmind": 109,
         "meta-ai": 52
       },
       {
         "name": "May",
-        "openai": 537,
+        "openai": 563,
         "anthropic": 281,
         "google-deepmind": 134,
         "meta-ai": 64
       },
       {
         "name": "Jun",
-        "openai": 638,
+        "openai": 668,
         "anthropic": 334,
         "google-deepmind": 159,
         "meta-ai": 76
       },
       {
         "name": "Jul",
-        "openai": 739,
+        "openai": 774,
         "anthropic": 387,
         "google-deepmind": 184,
         "meta-ai": 88
@@ -311,35 +311,35 @@
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 504,
+        "openai": 528,
         "anthropic": 264,
         "google-deepmind": 126,
         "meta-ai": 60
       },
       {
         "name": "Apr",
-        "openai": 621,
+        "openai": 651,
         "anthropic": 325,
         "google-deepmind": 155,
         "meta-ai": 74
       },
       {
         "name": "May",
-        "openai": 739,
+        "openai": 774,
         "anthropic": 387,
         "google-deepmind": 184,
         "meta-ai": 88
       },
       {
         "name": "Jun",
-        "openai": 856,
+        "openai": 897,
         "anthropic": 448,
         "google-deepmind": 214,
         "meta-ai": 102
       },
       {
         "name": "Jul",
-        "openai": 974,
+        "openai": 1020,
         "anthropic": 510,
         "google-deepmind": 243,
         "meta-ai": 116
@@ -385,6 +385,67 @@
   },
   "news": [
     {
+      "id": "news-b6ff183e",
+      "date": "2026-12-16",
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "content": "Meet 'dynamic weird machine programming'",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-1a41d08f",
+      "date": "2026-12-16",
+      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
+      "content": "## Summary\n\nMLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtain",
+      "category": "warning",
+      "impact": "Warning",
+      "views": 0,
+      "tags": [
+        "warning"
+      ]
+    },
+    {
+      "id": "news-18c3c369",
+      "date": "2026-12-16",
+      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
+      "content": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-729e9ae9",
+      "date": "2026-12-16",
+      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
+      "content": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-ef1c65a4",
+      "date": "2026-12-15",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "content": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptiv",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-eac7dd05",
       "date": "2026-12-15",
       "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
@@ -409,22 +470,10 @@
       ]
     },
     {
-      "id": "news-1a41d08f",
+      "id": "news-8cd3299f",
       "date": "2026-12-15",
-      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
-      "content": "## Summary\n\nMLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtain",
-      "category": "warning",
-      "impact": "Warning",
-      "views": 0,
-      "tags": [
-        "warning"
-      ]
-    },
-    {
-      "id": "news-18c3c369",
-      "date": "2026-12-15",
-      "title": "CVE: GHSA-4qq5-mxxx-m6gg - MLflow authentication requirement bypass can allow a user to arbitrarily create an account",
-      "content": "An attacker is able to arbitrarily create an account in MLflow bypassing any authentication requirement.",
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "content": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -433,10 +482,10 @@
       ]
     },
     {
-      "id": "news-729e9ae9",
+      "id": "news-5bfb6040",
       "date": "2026-12-15",
-      "title": "CVE: GHSA-59v3-898r-qwhj - MLflow Server-Side Request Forgery (SSRF)",
-      "content": "A malicious user could use this issue to access internal HTTP(s) servers and in the worst case (ie: aws instance) it could be abused to get a remote code execution on the victim machine.",
+      "title": "Financial regulators confident on bank security, mostly mum on technical details",
+      "content": "<p>The post <a href=\"https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/\">Financial regulators confident on bank security, mostly mum on technical details</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -457,9 +506,9 @@
       ]
     },
     {
-      "id": "news-eae1fa95",
+      "id": "news-1835fcbc",
       "date": "2026-12-14",
-      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
       "content": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.\n\n\"Zotero-mcp-server\" is a Python package that allows AI assistants to directly i",
       "category": "moderate",
       "impact": "Moderate",
@@ -516,56 +565,6 @@
       "impact": "Moderate",
       "views": 0,
       "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-97e0f840",
-      "date": "2026-12-12",
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "content": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server com",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-2113a632",
-      "date": "2026-12-11",
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "content": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.\n\nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-c8a4a88e",
-      "date": "2026-12-11",
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "content": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.\n\n\"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure deve",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-d523b05d",
-      "date": "2026-12-11",
-      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-      "content": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "openai",
-        "anthropic",
         "moderate"
       ]
     }
