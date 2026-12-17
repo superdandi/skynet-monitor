@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-17 05:35 UTC",
+  "lastUpdated": "2026-12-17 12:48 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 92,
+      "probability": 80,
       "trend": {
-        "value": 0,
-        "direction": "up"
+        "value": 12,
+        "direction": "down"
       },
       "riskLevel": "critical",
       "riskFactors": 1,
-      "recentIncidents": 5,
+      "recentIncidents": 2,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 48,
+      "probability": 44,
       "trend": {
-        "value": 0,
-        "direction": "up"
+        "value": 4,
+        "direction": "down"
       },
       "riskLevel": "high",
       "riskFactors": 1,
-      "recentIncidents": 3,
+      "recentIncidents": 2,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -200,36 +200,36 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 736,
-        "anthropic": 384,
+        "openai": 640,
+        "anthropic": 352,
         "google-deepmind": 168,
         "meta-ai": 80
       },
       {
         "name": "Apr",
-        "openai": 883,
-        "anthropic": 460,
+        "openai": 768,
+        "anthropic": 422,
         "google-deepmind": 201,
         "meta-ai": 96
       },
       {
         "name": "May",
-        "openai": 1030,
-        "anthropic": 537,
+        "openai": 896,
+        "anthropic": 492,
         "google-deepmind": 235,
         "meta-ai": 112
       },
       {
         "name": "Jun",
-        "openai": 1177,
-        "anthropic": 614,
+        "openai": 1024,
+        "anthropic": 563,
         "google-deepmind": 268,
         "meta-ai": 128
       },
       {
         "name": "Jul",
-        "openai": 1324,
-        "anthropic": 691,
+        "openai": 1152,
+        "anthropic": 633,
         "google-deepmind": 302,
         "meta-ai": 144
       }
@@ -237,36 +237,36 @@
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 662,
-        "anthropic": 345,
+        "openai": 576,
+        "anthropic": 316,
         "google-deepmind": 151,
         "meta-ai": 72
       },
       {
         "name": "Apr",
-        "openai": 791,
-        "anthropic": 412,
+        "openai": 688,
+        "anthropic": 378,
         "google-deepmind": 180,
         "meta-ai": 86
       },
       {
         "name": "May",
-        "openai": 920,
-        "anthropic": 480,
+        "openai": 800,
+        "anthropic": 440,
         "google-deepmind": 210,
         "meta-ai": 100
       },
       {
         "name": "Jun",
-        "openai": 1048,
-        "anthropic": 547,
+        "openai": 912,
+        "anthropic": 501,
         "google-deepmind": 239,
         "meta-ai": 114
       },
       {
         "name": "Jul",
-        "openai": 1177,
-        "anthropic": 614,
+        "openai": 1024,
+        "anthropic": 563,
         "google-deepmind": 268,
         "meta-ai": 128
       }
@@ -274,36 +274,36 @@
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 368,
-        "anthropic": 192,
+        "openai": 320,
+        "anthropic": 176,
         "google-deepmind": 84,
         "meta-ai": 40
       },
       {
         "name": "Apr",
-        "openai": 478,
-        "anthropic": 249,
+        "openai": 416,
+        "anthropic": 228,
         "google-deepmind": 109,
         "meta-ai": 52
       },
       {
         "name": "May",
-        "openai": 588,
-        "anthropic": 307,
+        "openai": 512,
+        "anthropic": 281,
         "google-deepmind": 134,
         "meta-ai": 64
       },
       {
         "name": "Jun",
-        "openai": 699,
-        "anthropic": 364,
+        "openai": 608,
+        "anthropic": 334,
         "google-deepmind": 159,
         "meta-ai": 76
       },
       {
         "name": "Jul",
-        "openai": 809,
-        "anthropic": 422,
+        "openai": 704,
+        "anthropic": 387,
         "google-deepmind": 184,
         "meta-ai": 88
       }
@@ -311,36 +311,36 @@
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 552,
-        "anthropic": 288,
+        "openai": 480,
+        "anthropic": 264,
         "google-deepmind": 126,
         "meta-ai": 60
       },
       {
         "name": "Apr",
-        "openai": 680,
-        "anthropic": 355,
+        "openai": 592,
+        "anthropic": 325,
         "google-deepmind": 155,
         "meta-ai": 74
       },
       {
         "name": "May",
-        "openai": 809,
-        "anthropic": 422,
+        "openai": 704,
+        "anthropic": 387,
         "google-deepmind": 184,
         "meta-ai": 88
       },
       {
         "name": "Jun",
-        "openai": 938,
-        "anthropic": 489,
+        "openai": 816,
+        "anthropic": 448,
         "google-deepmind": 214,
         "meta-ai": 102
       },
       {
         "name": "Jul",
-        "openai": 1067,
-        "anthropic": 556,
+        "openai": 928,
+        "anthropic": 510,
         "google-deepmind": 243,
         "meta-ai": 116
       }
@@ -385,6 +385,30 @@
   },
   "news": [
     {
+      "id": "news-ad917b41",
+      "date": "2026-12-17",
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "content": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text com",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
+      "id": "news-b6d0ae12",
+      "date": "2026-12-17",
+      "title": "Vibecoding comes to the mercenary spyware business",
+      "content": "<p>Candiru’s use of AI might have helped researchers uncover an exploit, but it could be a sign of things to come, with firms becoming more agile.</p>\n<p>The post <a href=\"https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/\">Vibecoding comes to the",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-1a41d08f",
       "date": "2026-12-17",
       "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
@@ -406,43 +430,6 @@
       "views": 0,
       "tags": [
         "critical"
-      ]
-    },
-    {
-      "id": "news-4c79816a",
-      "date": "2026-12-16",
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "content": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-ef1ed445",
-      "date": "2026-12-16",
-      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
-      "content": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-b6ff183e",
-      "date": "2026-12-16",
-      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
-      "content": "Meet 'dynamic weird machine programming'",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "openai",
-        "moderate"
       ]
     },
     {
@@ -559,10 +546,22 @@
       ]
     },
     {
-      "id": "news-8f893a57",
+      "id": "news-7e1f804e",
       "date": "2026-12-14",
-      "title": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
-      "content": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+      "title": "Researchers baited AI agents with retro video games. It worked.",
+      "content": "<p> Tracebit planted six games in a mock AWS environment to distract AI agents during simulated cyberattacks. The gambit slowed them down, though some found ways to cheat.</p>\n<p>The post <a href=\"https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agen",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-97e0f840",
+      "date": "2026-12-12",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "content": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server com",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
