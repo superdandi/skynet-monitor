@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-17 12:48 UTC",
+  "lastUpdated": "2026-12-17 21:57 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 80,
+      "probability": 88,
       "trend": {
-        "value": 12,
-        "direction": "down"
+        "value": 8,
+        "direction": "up"
       },
       "riskLevel": "critical",
       "riskFactors": 1,
-      "recentIncidents": 2,
+      "recentIncidents": 4,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 44,
+      "probability": 48,
       "trend": {
         "value": 4,
-        "direction": "down"
+        "direction": "up"
       },
       "riskLevel": "high",
       "riskFactors": 1,
-      "recentIncidents": 2,
+      "recentIncidents": 3,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -200,36 +200,36 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 640,
-        "anthropic": 352,
+        "openai": 704,
+        "anthropic": 384,
         "google-deepmind": 168,
         "meta-ai": 80
       },
       {
         "name": "Apr",
-        "openai": 768,
-        "anthropic": 422,
+        "openai": 844,
+        "anthropic": 460,
         "google-deepmind": 201,
         "meta-ai": 96
       },
       {
         "name": "May",
-        "openai": 896,
-        "anthropic": 492,
+        "openai": 985,
+        "anthropic": 537,
         "google-deepmind": 235,
         "meta-ai": 112
       },
       {
         "name": "Jun",
-        "openai": 1024,
-        "anthropic": 563,
+        "openai": 1126,
+        "anthropic": 614,
         "google-deepmind": 268,
         "meta-ai": 128
       },
       {
         "name": "Jul",
-        "openai": 1152,
-        "anthropic": 633,
+        "openai": 1267,
+        "anthropic": 691,
         "google-deepmind": 302,
         "meta-ai": 144
       }
@@ -237,36 +237,36 @@
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 576,
-        "anthropic": 316,
+        "openai": 633,
+        "anthropic": 345,
         "google-deepmind": 151,
         "meta-ai": 72
       },
       {
         "name": "Apr",
-        "openai": 688,
-        "anthropic": 378,
+        "openai": 756,
+        "anthropic": 412,
         "google-deepmind": 180,
         "meta-ai": 86
       },
       {
         "name": "May",
-        "openai": 800,
-        "anthropic": 440,
+        "openai": 880,
+        "anthropic": 480,
         "google-deepmind": 210,
         "meta-ai": 100
       },
       {
         "name": "Jun",
-        "openai": 912,
-        "anthropic": 501,
+        "openai": 1003,
+        "anthropic": 547,
         "google-deepmind": 239,
         "meta-ai": 114
       },
       {
         "name": "Jul",
-        "openai": 1024,
-        "anthropic": 563,
+        "openai": 1126,
+        "anthropic": 614,
         "google-deepmind": 268,
         "meta-ai": 128
       }
@@ -274,36 +274,36 @@
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 320,
-        "anthropic": 176,
+        "openai": 352,
+        "anthropic": 192,
         "google-deepmind": 84,
         "meta-ai": 40
       },
       {
         "name": "Apr",
-        "openai": 416,
-        "anthropic": 228,
+        "openai": 457,
+        "anthropic": 249,
         "google-deepmind": 109,
         "meta-ai": 52
       },
       {
         "name": "May",
-        "openai": 512,
-        "anthropic": 281,
+        "openai": 563,
+        "anthropic": 307,
         "google-deepmind": 134,
         "meta-ai": 64
       },
       {
         "name": "Jun",
-        "openai": 608,
-        "anthropic": 334,
+        "openai": 668,
+        "anthropic": 364,
         "google-deepmind": 159,
         "meta-ai": 76
       },
       {
         "name": "Jul",
-        "openai": 704,
-        "anthropic": 387,
+        "openai": 774,
+        "anthropic": 422,
         "google-deepmind": 184,
         "meta-ai": 88
       }
@@ -311,36 +311,36 @@
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 480,
-        "anthropic": 264,
+        "openai": 528,
+        "anthropic": 288,
         "google-deepmind": 126,
         "meta-ai": 60
       },
       {
         "name": "Apr",
-        "openai": 592,
-        "anthropic": 325,
+        "openai": 651,
+        "anthropic": 355,
         "google-deepmind": 155,
         "meta-ai": 74
       },
       {
         "name": "May",
-        "openai": 704,
-        "anthropic": 387,
+        "openai": 774,
+        "anthropic": 422,
         "google-deepmind": 184,
         "meta-ai": 88
       },
       {
         "name": "Jun",
-        "openai": 816,
-        "anthropic": 448,
+        "openai": 897,
+        "anthropic": 489,
         "google-deepmind": 214,
         "meta-ai": 102
       },
       {
         "name": "Jul",
-        "openai": 928,
-        "anthropic": 510,
+        "openai": 1020,
+        "anthropic": 556,
         "google-deepmind": 243,
         "meta-ai": 116
       }
@@ -385,6 +385,54 @@
   },
   "news": [
     {
+      "id": "news-35689057",
+      "date": "2026-12-18",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "content": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWha",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-d1e31249",
+      "date": "2026-12-17",
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "content": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repos",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-1caa42ae",
+      "date": "2026-12-17",
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "content": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also ca",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-a48d036f",
+      "date": "2026-12-17",
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "content": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbs",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-ad917b41",
       "date": "2026-12-17",
       "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
@@ -394,6 +442,18 @@
       "views": 0,
       "tags": [
         "critical"
+      ]
+    },
+    {
+      "id": "news-bce95bc1",
+      "date": "2026-12-17",
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "content": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
       ]
     },
     {
@@ -409,18 +469,6 @@
       ]
     },
     {
-      "id": "news-1a41d08f",
-      "date": "2026-12-17",
-      "title": "CVE: GHSA-26p8-2jq9-3vq9 - MLflow vulnerable to remote code execution on unauthenticated servers via third-party scorer ",
-      "content": "## Summary\n\nMLflow 3.12.0 introduced registration and deserialization support for third-party scorers in OSS MLflow. During scorer deserialization, the server accepts a request-controlled Python module path beneath one of four allowed package prefixes, imports that module, obtain",
-      "category": "warning",
-      "impact": "Warning",
-      "views": 0,
-      "tags": [
-        "warning"
-      ]
-    },
-    {
       "id": "news-cd986f6d",
       "date": "2026-12-16",
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -430,6 +478,31 @@
       "views": 0,
       "tags": [
         "critical"
+      ]
+    },
+    {
+      "id": "news-ef1ed445",
+      "date": "2026-12-16",
+      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+      "content": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-b6ff183e",
+      "date": "2026-12-16",
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "content": "Meet 'dynamic weird machine programming'",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "moderate"
       ]
     },
     {
@@ -487,81 +560,6 @@
       "date": "2026-12-15",
       "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
       "content": "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.\n  Your riskiest new developers sit in finance and marketing: AI ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-5bfb6040",
-      "date": "2026-12-15",
-      "title": "Financial regulators confident on bank security, mostly mum on technical details",
-      "content": "<p>The post <a href=\"https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/\">Financial regulators confident on bank security, mostly mum on technical details</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-45457910",
-      "date": "2026-12-14",
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "content": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much.\n\nAttackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some ha",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-1835fcbc",
-      "date": "2026-12-14",
-      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "content": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.\n\n\"Zotero-mcp-server\" is a Python package that allows AI assistants to directly i",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-4af07914",
-      "date": "2026-12-14",
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "content": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.\n\n",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "openai",
-        "anthropic",
-        "google-deepmind",
-        "critical"
-      ]
-    },
-    {
-      "id": "news-7e1f804e",
-      "date": "2026-12-14",
-      "title": "Researchers baited AI agents with retro video games. It worked.",
-      "content": "<p> Tracebit planted six games in a mock AWS environment to distract AI agents during simulated cyberattacks. The gambit slowed them down, though some found ways to cheat.</p>\n<p>The post <a href=\"https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agen",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-97e0f840",
-      "date": "2026-12-12",
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "content": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server com",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
