@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18 04:59 UTC",
+  "lastUpdated": "2026-12-18 12:27 UTC",
   "companies": [
     {
       "id": "openai",
@@ -8,12 +8,12 @@
       "description": "Frontier AI research lab behind GPT and o-series models",
       "probability": 80,
       "trend": {
-        "value": 8,
-        "direction": "down"
+        "value": 0,
+        "direction": "up"
       },
       "riskLevel": "critical",
-      "riskFactors": 1,
-      "recentIncidents": 2,
+      "riskFactors": 0,
+      "recentIncidents": 3,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -31,13 +31,13 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 44,
+      "probability": 40,
       "trend": {
         "value": 4,
         "direction": "down"
       },
       "riskLevel": "high",
-      "riskFactors": 1,
+      "riskFactors": 0,
       "recentIncidents": 2,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
@@ -56,14 +56,14 @@
       "name": "Google DeepMind",
       "shortName": "DeepMind",
       "description": "Alphabet's AI research division",
-      "probability": 21,
+      "probability": 13,
       "trend": {
-        "value": 0,
-        "direction": "up"
+        "value": 8,
+        "direction": "down"
       },
       "riskLevel": "moderate",
-      "riskFactors": 1,
-      "recentIncidents": 1,
+      "riskFactors": 0,
+      "recentIncidents": 0,
       "statusMessage": "Stable - no major security incidents",
       "statusIcon": "shield",
       "statusColor": "green",
@@ -201,36 +201,36 @@
       {
         "name": "Mar",
         "openai": 640,
-        "anthropic": 352,
-        "google-deepmind": 168,
+        "anthropic": 320,
+        "google-deepmind": 104,
         "meta-ai": 80
       },
       {
         "name": "Apr",
         "openai": 768,
-        "anthropic": 422,
-        "google-deepmind": 201,
+        "anthropic": 384,
+        "google-deepmind": 124,
         "meta-ai": 96
       },
       {
         "name": "May",
         "openai": 896,
-        "anthropic": 492,
-        "google-deepmind": 235,
+        "anthropic": 448,
+        "google-deepmind": 145,
         "meta-ai": 112
       },
       {
         "name": "Jun",
         "openai": 1024,
-        "anthropic": 563,
-        "google-deepmind": 268,
+        "anthropic": 512,
+        "google-deepmind": 166,
         "meta-ai": 128
       },
       {
         "name": "Jul",
         "openai": 1152,
-        "anthropic": 633,
-        "google-deepmind": 302,
+        "anthropic": 576,
+        "google-deepmind": 187,
         "meta-ai": 144
       }
     ],
@@ -238,36 +238,36 @@
       {
         "name": "Mar",
         "openai": 576,
-        "anthropic": 316,
-        "google-deepmind": 151,
+        "anthropic": 288,
+        "google-deepmind": 93,
         "meta-ai": 72
       },
       {
         "name": "Apr",
         "openai": 688,
-        "anthropic": 378,
-        "google-deepmind": 180,
+        "anthropic": 344,
+        "google-deepmind": 111,
         "meta-ai": 86
       },
       {
         "name": "May",
         "openai": 800,
-        "anthropic": 440,
-        "google-deepmind": 210,
+        "anthropic": 400,
+        "google-deepmind": 130,
         "meta-ai": 100
       },
       {
         "name": "Jun",
         "openai": 912,
-        "anthropic": 501,
-        "google-deepmind": 239,
+        "anthropic": 456,
+        "google-deepmind": 148,
         "meta-ai": 114
       },
       {
         "name": "Jul",
         "openai": 1024,
-        "anthropic": 563,
-        "google-deepmind": 268,
+        "anthropic": 512,
+        "google-deepmind": 166,
         "meta-ai": 128
       }
     ],
@@ -275,36 +275,36 @@
       {
         "name": "Mar",
         "openai": 320,
-        "anthropic": 176,
-        "google-deepmind": 84,
+        "anthropic": 160,
+        "google-deepmind": 52,
         "meta-ai": 40
       },
       {
         "name": "Apr",
         "openai": 416,
-        "anthropic": 228,
-        "google-deepmind": 109,
+        "anthropic": 208,
+        "google-deepmind": 67,
         "meta-ai": 52
       },
       {
         "name": "May",
         "openai": 512,
-        "anthropic": 281,
-        "google-deepmind": 134,
+        "anthropic": 256,
+        "google-deepmind": 83,
         "meta-ai": 64
       },
       {
         "name": "Jun",
         "openai": 608,
-        "anthropic": 334,
-        "google-deepmind": 159,
+        "anthropic": 304,
+        "google-deepmind": 98,
         "meta-ai": 76
       },
       {
         "name": "Jul",
         "openai": 704,
-        "anthropic": 387,
-        "google-deepmind": 184,
+        "anthropic": 352,
+        "google-deepmind": 114,
         "meta-ai": 88
       }
     ],
@@ -312,36 +312,36 @@
       {
         "name": "Mar",
         "openai": 480,
-        "anthropic": 264,
-        "google-deepmind": 126,
+        "anthropic": 240,
+        "google-deepmind": 78,
         "meta-ai": 60
       },
       {
         "name": "Apr",
         "openai": 592,
-        "anthropic": 325,
-        "google-deepmind": 155,
+        "anthropic": 296,
+        "google-deepmind": 96,
         "meta-ai": 74
       },
       {
         "name": "May",
         "openai": 704,
-        "anthropic": 387,
-        "google-deepmind": 184,
+        "anthropic": 352,
+        "google-deepmind": 114,
         "meta-ai": 88
       },
       {
         "name": "Jun",
         "openai": 816,
-        "anthropic": 448,
-        "google-deepmind": 214,
+        "anthropic": 408,
+        "google-deepmind": 132,
         "meta-ai": 102
       },
       {
         "name": "Jul",
         "openai": 928,
-        "anthropic": 510,
-        "google-deepmind": 243,
+        "anthropic": 464,
+        "google-deepmind": 150,
         "meta-ai": 116
       }
     ],
@@ -384,6 +384,18 @@
     ]
   },
   "news": [
+    {
+      "id": "news-6c1ad443",
+      "date": "2026-12-18",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "content": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
     {
       "id": "news-35689057",
       "date": "2026-12-18",
@@ -445,6 +457,30 @@
       ]
     },
     {
+      "id": "news-1a61fc86",
+      "date": "2026-12-17",
+      "title": "Inception joins the ARTEX hacking party",
+      "content": "Unit 42 spotted the extortionists using the AI framework to target orgs",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-bce95bc1",
+      "date": "2026-12-17",
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "content": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-b6d0ae12",
       "date": "2026-12-17",
       "title": "Vibecoding comes to the mercenary spyware business",
@@ -457,15 +493,28 @@
       ]
     },
     {
-      "id": "news-cd986f6d",
+      "id": "news-ef1ed445",
       "date": "2026-12-16",
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "content": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-      "category": "critical",
-      "impact": "Critical",
+      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+      "content": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
+      "category": "moderate",
+      "impact": "Moderate",
       "views": 0,
       "tags": [
-        "critical"
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-b6ff183e",
+      "date": "2026-12-16",
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "content": "Meet 'dynamic weird machine programming'",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "moderate"
       ]
     },
     {
@@ -511,54 +560,6 @@
       "date": "2026-12-15",
       "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
       "content": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypa",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-105e98aa",
-      "date": "2026-12-15",
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "content": "TL;DR:\n\n\n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup.\n  Your riskiest new developers sit in finance and marketing: AI ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-5bfb6040",
-      "date": "2026-12-15",
-      "title": "Financial regulators confident on bank security, mostly mum on technical details",
-      "content": "<p>The post <a href=\"https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/\">Financial regulators confident on bank security, mostly mum on technical details</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-45457910",
-      "date": "2026-12-14",
-      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "content": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much.\n\nAttackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some ha",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-1835fcbc",
-      "date": "2026-12-14",
-      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "content": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.\n\n\"Zotero-mcp-server\" is a Python package that allows AI assistants to directly i",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
