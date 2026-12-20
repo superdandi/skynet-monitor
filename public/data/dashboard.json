@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-20 17:09 UTC",
+  "lastUpdated": "2026-12-20 21:24 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 76,
+      "probability": 84,
       "trend": {
         "value": 8,
-        "direction": "down"
+        "direction": "up"
       },
       "riskLevel": "critical",
       "riskFactors": 0,
-      "recentIncidents": 2,
+      "recentIncidents": 4,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 40,
+      "probability": 44,
       "trend": {
         "value": 4,
-        "direction": "down"
+        "direction": "up"
       },
       "riskLevel": "high",
       "riskFactors": 0,
-      "recentIncidents": 2,
+      "recentIncidents": 3,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -200,36 +200,36 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 608,
-        "anthropic": 320,
+        "openai": 672,
+        "anthropic": 352,
         "google-deepmind": 104,
         "meta-ai": 80
       },
       {
         "name": "Apr",
-        "openai": 729,
-        "anthropic": 384,
+        "openai": 806,
+        "anthropic": 422,
         "google-deepmind": 124,
         "meta-ai": 96
       },
       {
         "name": "May",
-        "openai": 851,
-        "anthropic": 448,
+        "openai": 940,
+        "anthropic": 492,
         "google-deepmind": 145,
         "meta-ai": 112
       },
       {
         "name": "Jun",
-        "openai": 972,
-        "anthropic": 512,
+        "openai": 1075,
+        "anthropic": 563,
         "google-deepmind": 166,
         "meta-ai": 128
       },
       {
         "name": "Jul",
-        "openai": 1094,
-        "anthropic": 576,
+        "openai": 1209,
+        "anthropic": 633,
         "google-deepmind": 187,
         "meta-ai": 144
       }
@@ -237,36 +237,36 @@
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 547,
-        "anthropic": 288,
+        "openai": 604,
+        "anthropic": 316,
         "google-deepmind": 93,
         "meta-ai": 72
       },
       {
         "name": "Apr",
-        "openai": 653,
-        "anthropic": 344,
+        "openai": 722,
+        "anthropic": 378,
         "google-deepmind": 111,
         "meta-ai": 86
       },
       {
         "name": "May",
-        "openai": 760,
-        "anthropic": 400,
+        "openai": 840,
+        "anthropic": 440,
         "google-deepmind": 130,
         "meta-ai": 100
       },
       {
         "name": "Jun",
-        "openai": 866,
-        "anthropic": 456,
+        "openai": 957,
+        "anthropic": 501,
         "google-deepmind": 148,
         "meta-ai": 114
       },
       {
         "name": "Jul",
-        "openai": 972,
-        "anthropic": 512,
+        "openai": 1075,
+        "anthropic": 563,
         "google-deepmind": 166,
         "meta-ai": 128
       }
@@ -274,36 +274,36 @@
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 304,
-        "anthropic": 160,
+        "openai": 336,
+        "anthropic": 176,
         "google-deepmind": 52,
         "meta-ai": 40
       },
       {
         "name": "Apr",
-        "openai": 395,
-        "anthropic": 208,
+        "openai": 436,
+        "anthropic": 228,
         "google-deepmind": 67,
         "meta-ai": 52
       },
       {
         "name": "May",
-        "openai": 486,
-        "anthropic": 256,
+        "openai": 537,
+        "anthropic": 281,
         "google-deepmind": 83,
         "meta-ai": 64
       },
       {
         "name": "Jun",
-        "openai": 577,
-        "anthropic": 304,
+        "openai": 638,
+        "anthropic": 334,
         "google-deepmind": 98,
         "meta-ai": 76
       },
       {
         "name": "Jul",
-        "openai": 668,
-        "anthropic": 352,
+        "openai": 739,
+        "anthropic": 387,
         "google-deepmind": 114,
         "meta-ai": 88
       }
@@ -311,36 +311,36 @@
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 456,
-        "anthropic": 240,
+        "openai": 504,
+        "anthropic": 264,
         "google-deepmind": 78,
         "meta-ai": 60
       },
       {
         "name": "Apr",
-        "openai": 562,
-        "anthropic": 296,
+        "openai": 621,
+        "anthropic": 325,
         "google-deepmind": 96,
         "meta-ai": 74
       },
       {
         "name": "May",
-        "openai": 668,
-        "anthropic": 352,
+        "openai": 739,
+        "anthropic": 387,
         "google-deepmind": 114,
         "meta-ai": 88
       },
       {
         "name": "Jun",
-        "openai": 775,
-        "anthropic": 408,
+        "openai": 856,
+        "anthropic": 448,
         "google-deepmind": 132,
         "meta-ai": 102
       },
       {
         "name": "Jul",
-        "openai": 881,
-        "anthropic": 464,
+        "openai": 974,
+        "anthropic": 510,
         "google-deepmind": 150,
         "meta-ai": 116
       }
@@ -507,6 +507,30 @@
       ]
     },
     {
+      "id": "news-1a61fc86",
+      "date": "2026-12-17",
+      "title": "Inception joins the ARTEX hacking party",
+      "content": "Unit 42 spotted the extortionists using the AI framework to target orgs",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-bce95bc1",
+      "date": "2026-12-17",
+      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+      "content": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-b6d0ae12",
       "date": "2026-12-17",
       "title": "Vibecoding comes to the mercenary spyware business",
@@ -519,10 +543,10 @@
       ]
     },
     {
-      "id": "news-78296d95",
+      "id": "news-ef1ed445",
       "date": "2026-12-16",
-      "title": "Hacking the Law",
-      "content": "<p>In 2021 I first <a href=\"https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html\">wrote about</a> AIs finding loopholes&#8212;vulnerabilities and exploits&#8212;in the tax code, and in law in general.</p>\n<p>Someone <a href=\"https://lexifina.com/blog/sear",
+      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+      "content": "Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -531,40 +555,15 @@
       ]
     },
     {
-      "id": "news-cafc47e4",
+      "id": "news-b6ff183e",
       "date": "2026-12-16",
-      "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
-      "content": "<p>The lawsuit argues that AI companies knowingly created models that were capable of hacking into real victims on the internet.</p>\n<p>The post <a href=\"https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/\">Four states sued AI companies,",
+      "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "content": "Meet 'dynamic weird machine programming'",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
       "tags": [
         "openai",
-        "anthropic",
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-ef1c65a4",
-      "date": "2026-12-15",
-      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-      "content": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS.\n\nThe iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptiv",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-eac7dd05",
-      "date": "2026-12-15",
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "content": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.\n\nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypa",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
         "moderate"
       ]
     }
