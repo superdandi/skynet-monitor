@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20 21:24 UTC",
+  "lastUpdated": "2026-12-21 05:12 UTC",
   "companies": [
     {
       "id": "openai",
@@ -8,7 +8,7 @@
       "description": "Frontier AI research lab behind GPT and o-series models",
       "probability": 84,
       "trend": {
-        "value": 8,
+        "value": 0,
         "direction": "up"
       },
       "riskLevel": "critical",
@@ -33,7 +33,7 @@
       "description": "AI safety company behind Claude models",
       "probability": 44,
       "trend": {
-        "value": 4,
+        "value": 0,
         "direction": "up"
       },
       "riskLevel": "high",
