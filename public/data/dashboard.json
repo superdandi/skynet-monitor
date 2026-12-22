@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-22 00:21 UTC",
+  "lastUpdated": "2026-12-22 13:50 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 84,
+      "probability": 92,
       "trend": {
-        "value": 0,
+        "value": 8,
         "direction": "up"
       },
       "riskLevel": "critical",
-      "riskFactors": 0,
-      "recentIncidents": 4,
+      "riskFactors": 1,
+      "recentIncidents": 5,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -33,8 +33,8 @@
       "description": "AI safety company behind Claude models",
       "probability": 44,
       "trend": {
-        "value": 4,
-        "direction": "down"
+        "value": 0,
+        "direction": "up"
       },
       "riskLevel": "high",
       "riskFactors": 0,
@@ -56,14 +56,14 @@
       "name": "Google DeepMind",
       "shortName": "DeepMind",
       "description": "Alphabet's AI research division",
-      "probability": 18,
+      "probability": 22,
       "trend": {
-        "value": 0,
+        "value": 4,
         "direction": "up"
       },
       "riskLevel": "moderate",
       "riskFactors": 0,
-      "recentIncidents": 1,
+      "recentIncidents": 2,
       "statusMessage": "Stable - no major security incidents",
       "statusIcon": "shield",
       "statusColor": "green",
@@ -200,148 +200,148 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 672,
+        "openai": 736,
         "anthropic": 352,
-        "google-deepmind": 144,
+        "google-deepmind": 176,
         "meta-ai": 80
       },
       {
         "name": "Apr",
-        "openai": 806,
+        "openai": 883,
         "anthropic": 422,
-        "google-deepmind": 172,
+        "google-deepmind": 211,
         "meta-ai": 96
       },
       {
         "name": "May",
-        "openai": 940,
+        "openai": 1030,
         "anthropic": 492,
-        "google-deepmind": 201,
+        "google-deepmind": 246,
         "meta-ai": 112
       },
       {
         "name": "Jun",
-        "openai": 1075,
+        "openai": 1177,
         "anthropic": 563,
-        "google-deepmind": 230,
+        "google-deepmind": 281,
         "meta-ai": 128
       },
       {
         "name": "Jul",
-        "openai": 1209,
+        "openai": 1324,
         "anthropic": 633,
-        "google-deepmind": 259,
+        "google-deepmind": 316,
         "meta-ai": 144
       }
     ],
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 604,
+        "openai": 662,
         "anthropic": 316,
-        "google-deepmind": 129,
+        "google-deepmind": 158,
         "meta-ai": 72
       },
       {
         "name": "Apr",
-        "openai": 722,
+        "openai": 791,
         "anthropic": 378,
-        "google-deepmind": 154,
+        "google-deepmind": 189,
         "meta-ai": 86
       },
       {
         "name": "May",
-        "openai": 840,
+        "openai": 920,
         "anthropic": 440,
-        "google-deepmind": 180,
+        "google-deepmind": 220,
         "meta-ai": 100
       },
       {
         "name": "Jun",
-        "openai": 957,
+        "openai": 1048,
         "anthropic": 501,
-        "google-deepmind": 205,
+        "google-deepmind": 250,
         "meta-ai": 114
       },
       {
         "name": "Jul",
-        "openai": 1075,
+        "openai": 1177,
         "anthropic": 563,
-        "google-deepmind": 230,
+        "google-deepmind": 281,
         "meta-ai": 128
       }
     ],
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 336,
+        "openai": 368,
         "anthropic": 176,
-        "google-deepmind": 72,
+        "google-deepmind": 88,
         "meta-ai": 40
       },
       {
         "name": "Apr",
-        "openai": 436,
+        "openai": 478,
         "anthropic": 228,
-        "google-deepmind": 93,
+        "google-deepmind": 114,
         "meta-ai": 52
       },
       {
         "name": "May",
-        "openai": 537,
+        "openai": 588,
         "anthropic": 281,
-        "google-deepmind": 115,
+        "google-deepmind": 140,
         "meta-ai": 64
       },
       {
         "name": "Jun",
-        "openai": 638,
+        "openai": 699,
         "anthropic": 334,
-        "google-deepmind": 136,
+        "google-deepmind": 167,
         "meta-ai": 76
       },
       {
         "name": "Jul",
-        "openai": 739,
+        "openai": 809,
         "anthropic": 387,
-        "google-deepmind": 158,
+        "google-deepmind": 193,
         "meta-ai": 88
       }
     ],
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 504,
+        "openai": 552,
         "anthropic": 264,
-        "google-deepmind": 108,
+        "google-deepmind": 132,
         "meta-ai": 60
       },
       {
         "name": "Apr",
-        "openai": 621,
+        "openai": 680,
         "anthropic": 325,
-        "google-deepmind": 133,
+        "google-deepmind": 162,
         "meta-ai": 74
       },
       {
         "name": "May",
-        "openai": 739,
+        "openai": 809,
         "anthropic": 387,
-        "google-deepmind": 158,
+        "google-deepmind": 193,
         "meta-ai": 88
       },
       {
         "name": "Jun",
-        "openai": 856,
+        "openai": 938,
         "anthropic": 448,
-        "google-deepmind": 183,
+        "google-deepmind": 224,
         "meta-ai": 102
       },
       {
         "name": "Jul",
-        "openai": 974,
+        "openai": 1067,
         "anthropic": 510,
-        "google-deepmind": 208,
+        "google-deepmind": 255,
         "meta-ai": 116
       }
     ],
@@ -385,6 +385,94 @@
   },
   "news": [
     {
+      "id": "news-6eb833e2",
+      "date": "2026-12-22",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "content": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAnthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major im",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "anthropic",
+        "google-deepmind",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-a58cfb07",
+      "date": "2026-12-22",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "content": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-d54c3b52",
+      "date": "2026-12-22",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "content": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-8203ff02",
+      "date": "2026-12-22",
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "content": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "openai",
+        "critical"
+      ]
+    },
+    {
+      "id": "news-c38c0955",
+      "date": "2026-12-22",
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "content": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-93f8d9ba",
+      "date": "2026-12-22",
+      "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code exec",
+      "content": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories tha",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-19292890",
+      "date": "2026-12-22",
+      "title": "CVE: GHSA-28fh-3wp4-rx6v - MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+      "content": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-62efadc2",
       "date": "2026-12-21",
       "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
@@ -397,9 +485,9 @@
       ]
     },
     {
-      "id": "news-b3540447",
+      "id": "news-29951f0c",
       "date": "2026-12-21",
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "content": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up ",
       "category": "moderate",
       "impact": "Moderate",
@@ -482,90 +570,6 @@
       "tags": [
         "openai",
         "anthropic",
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-8ae3737f",
-      "date": "2026-12-18",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "content": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.\n\nLiteLLM is an ope",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-fb5c935b",
-      "date": "2026-12-18",
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "content": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same standard yet. Most went into p",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-6c1ad443",
-      "date": "2026-12-18",
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "content": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-35689057",
-      "date": "2026-12-18",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "content": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWha",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-d1e31249",
-      "date": "2026-12-17",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "content": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repos",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-1caa42ae",
-      "date": "2026-12-17",
-      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-      "content": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also ca",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-a48d036f",
-      "date": "2026-12-17",
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "content": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbs",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
         "moderate"
       ]
     }
