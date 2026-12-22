@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21 14:53 UTC",
+  "lastUpdated": "2026-12-22 00:21 UTC",
   "companies": [
     {
       "id": "openai",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 48,
+      "probability": 44,
       "trend": {
         "value": 4,
-        "direction": "up"
+        "direction": "down"
       },
       "riskLevel": "high",
       "riskFactors": 0,
-      "recentIncidents": 4,
+      "recentIncidents": 3,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -58,7 +58,7 @@
       "description": "Alphabet's AI research division",
       "probability": 18,
       "trend": {
-        "value": 5,
+        "value": 0,
         "direction": "up"
       },
       "riskLevel": "moderate",
@@ -201,35 +201,35 @@
       {
         "name": "Mar",
         "openai": 672,
-        "anthropic": 384,
+        "anthropic": 352,
         "google-deepmind": 144,
         "meta-ai": 80
       },
       {
         "name": "Apr",
         "openai": 806,
-        "anthropic": 460,
+        "anthropic": 422,
         "google-deepmind": 172,
         "meta-ai": 96
       },
       {
         "name": "May",
         "openai": 940,
-        "anthropic": 537,
+        "anthropic": 492,
         "google-deepmind": 201,
         "meta-ai": 112
       },
       {
         "name": "Jun",
         "openai": 1075,
-        "anthropic": 614,
+        "anthropic": 563,
         "google-deepmind": 230,
         "meta-ai": 128
       },
       {
         "name": "Jul",
         "openai": 1209,
-        "anthropic": 691,
+        "anthropic": 633,
         "google-deepmind": 259,
         "meta-ai": 144
       }
@@ -238,35 +238,35 @@
       {
         "name": "Mar",
         "openai": 604,
-        "anthropic": 345,
+        "anthropic": 316,
         "google-deepmind": 129,
         "meta-ai": 72
       },
       {
         "name": "Apr",
         "openai": 722,
-        "anthropic": 412,
+        "anthropic": 378,
         "google-deepmind": 154,
         "meta-ai": 86
       },
       {
         "name": "May",
         "openai": 840,
-        "anthropic": 480,
+        "anthropic": 440,
         "google-deepmind": 180,
         "meta-ai": 100
       },
       {
         "name": "Jun",
         "openai": 957,
-        "anthropic": 547,
+        "anthropic": 501,
         "google-deepmind": 205,
         "meta-ai": 114
       },
       {
         "name": "Jul",
         "openai": 1075,
-        "anthropic": 614,
+        "anthropic": 563,
         "google-deepmind": 230,
         "meta-ai": 128
       }
@@ -275,35 +275,35 @@
       {
         "name": "Mar",
         "openai": 336,
-        "anthropic": 192,
+        "anthropic": 176,
         "google-deepmind": 72,
         "meta-ai": 40
       },
       {
         "name": "Apr",
         "openai": 436,
-        "anthropic": 249,
+        "anthropic": 228,
         "google-deepmind": 93,
         "meta-ai": 52
       },
       {
         "name": "May",
         "openai": 537,
-        "anthropic": 307,
+        "anthropic": 281,
         "google-deepmind": 115,
         "meta-ai": 64
       },
       {
         "name": "Jun",
         "openai": 638,
-        "anthropic": 364,
+        "anthropic": 334,
         "google-deepmind": 136,
         "meta-ai": 76
       },
       {
         "name": "Jul",
         "openai": 739,
-        "anthropic": 422,
+        "anthropic": 387,
         "google-deepmind": 158,
         "meta-ai": 88
       }
@@ -312,35 +312,35 @@
       {
         "name": "Mar",
         "openai": 504,
-        "anthropic": 288,
+        "anthropic": 264,
         "google-deepmind": 108,
         "meta-ai": 60
       },
       {
         "name": "Apr",
         "openai": 621,
-        "anthropic": 355,
+        "anthropic": 325,
         "google-deepmind": 133,
         "meta-ai": 74
       },
       {
         "name": "May",
         "openai": 739,
-        "anthropic": 422,
+        "anthropic": 387,
         "google-deepmind": 158,
         "meta-ai": 88
       },
       {
         "name": "Jun",
         "openai": 856,
-        "anthropic": 489,
+        "anthropic": 448,
         "google-deepmind": 183,
         "meta-ai": 102
       },
       {
         "name": "Jul",
         "openai": 974,
-        "anthropic": 556,
+        "anthropic": 510,
         "google-deepmind": 208,
         "meta-ai": 116
       }
@@ -385,6 +385,18 @@
   },
   "news": [
     {
+      "id": "news-62efadc2",
+      "date": "2026-12-21",
+      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "content": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An offic",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
       "id": "news-b3540447",
       "date": "2026-12-21",
       "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
@@ -419,6 +431,43 @@
       "views": 0,
       "tags": [
         "anthropic",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-a7957542",
+      "date": "2026-12-21",
+      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+      "content": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-c637e76a",
+      "date": "2026-12-21",
+      "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+      "content": "The model is the problem and the solution",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "openai",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-0a5ca3e4",
+      "date": "2026-12-21",
+      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
+      "content": "<p>Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.</p>\n<p>The post <a href=\"https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-s",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
         "moderate"
       ]
     },
@@ -485,18 +534,6 @@
       ]
     },
     {
-      "id": "news-dd128fd7",
-      "date": "2026-12-18",
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "content": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behav",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
       "id": "news-d1e31249",
       "date": "2026-12-17",
       "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
@@ -525,42 +562,6 @@
       "date": "2026-12-17",
       "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
       "content": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.&nbs",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-ad917b41",
-      "date": "2026-12-17",
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "content": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident.\n\nFiles copied from the system's databases are believed to include employees' phone numbers and text com",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
-      ]
-    },
-    {
-      "id": "news-1a61fc86",
-      "date": "2026-12-17",
-      "title": "Inception joins the ARTEX hacking party",
-      "content": "Unit 42 spotted the extortionists using the AI framework to target orgs",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-bce95bc1",
-      "date": "2026-12-17",
-      "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-      "content": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
