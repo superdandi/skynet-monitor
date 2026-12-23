@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-22 22:55 UTC",
+  "lastUpdated": "2026-12-23 05:46 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 72,
+      "probability": 88,
       "trend": {
-        "value": 20,
-        "direction": "down"
+        "value": 16,
+        "direction": "up"
       },
       "riskLevel": "critical",
-      "riskFactors": 0,
-      "recentIncidents": 1,
+      "riskFactors": 1,
+      "recentIncidents": 4,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -33,8 +33,8 @@
       "description": "AI safety company behind Claude models",
       "probability": 40,
       "trend": {
-        "value": 4,
-        "direction": "down"
+        "value": 0,
+        "direction": "up"
       },
       "riskLevel": "high",
       "riskFactors": 0,
@@ -200,35 +200,35 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 576,
+        "openai": 704,
         "anthropic": 320,
         "google-deepmind": 176,
         "meta-ai": 80
       },
       {
         "name": "Apr",
-        "openai": 691,
+        "openai": 844,
         "anthropic": 384,
         "google-deepmind": 211,
         "meta-ai": 96
       },
       {
         "name": "May",
-        "openai": 806,
+        "openai": 985,
         "anthropic": 448,
         "google-deepmind": 246,
         "meta-ai": 112
       },
       {
         "name": "Jun",
-        "openai": 921,
+        "openai": 1126,
         "anthropic": 512,
         "google-deepmind": 281,
         "meta-ai": 128
       },
       {
         "name": "Jul",
-        "openai": 1036,
+        "openai": 1267,
         "anthropic": 576,
         "google-deepmind": 316,
         "meta-ai": 144
@@ -237,35 +237,35 @@
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 518,
+        "openai": 633,
         "anthropic": 288,
         "google-deepmind": 158,
         "meta-ai": 72
       },
       {
         "name": "Apr",
-        "openai": 619,
+        "openai": 756,
         "anthropic": 344,
         "google-deepmind": 189,
         "meta-ai": 86
       },
       {
         "name": "May",
-        "openai": 720,
+        "openai": 880,
         "anthropic": 400,
         "google-deepmind": 220,
         "meta-ai": 100
       },
       {
         "name": "Jun",
-        "openai": 820,
+        "openai": 1003,
         "anthropic": 456,
         "google-deepmind": 250,
         "meta-ai": 114
       },
       {
         "name": "Jul",
-        "openai": 921,
+        "openai": 1126,
         "anthropic": 512,
         "google-deepmind": 281,
         "meta-ai": 128
@@ -274,35 +274,35 @@
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 288,
+        "openai": 352,
         "anthropic": 160,
         "google-deepmind": 88,
         "meta-ai": 40
       },
       {
         "name": "Apr",
-        "openai": 374,
+        "openai": 457,
         "anthropic": 208,
         "google-deepmind": 114,
         "meta-ai": 52
       },
       {
         "name": "May",
-        "openai": 460,
+        "openai": 563,
         "anthropic": 256,
         "google-deepmind": 140,
         "meta-ai": 64
       },
       {
         "name": "Jun",
-        "openai": 547,
+        "openai": 668,
         "anthropic": 304,
         "google-deepmind": 167,
         "meta-ai": 76
       },
       {
         "name": "Jul",
-        "openai": 633,
+        "openai": 774,
         "anthropic": 352,
         "google-deepmind": 193,
         "meta-ai": 88
@@ -311,35 +311,35 @@
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 432,
+        "openai": 528,
         "anthropic": 240,
         "google-deepmind": 132,
         "meta-ai": 60
       },
       {
         "name": "Apr",
-        "openai": 532,
+        "openai": 651,
         "anthropic": 296,
         "google-deepmind": 162,
         "meta-ai": 74
       },
       {
         "name": "May",
-        "openai": 633,
+        "openai": 774,
         "anthropic": 352,
         "google-deepmind": 193,
         "meta-ai": 88
       },
       {
         "name": "Jun",
-        "openai": 734,
+        "openai": 897,
         "anthropic": 408,
         "google-deepmind": 224,
         "meta-ai": 102
       },
       {
         "name": "Jul",
-        "openai": 835,
+        "openai": 1020,
         "anthropic": 464,
         "google-deepmind": 255,
         "meta-ai": 116
@@ -384,6 +384,30 @@
     ]
   },
   "news": [
+    {
+      "id": "news-93f8d9ba",
+      "date": "2026-12-23",
+      "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code exec",
+      "content": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories tha",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-19292890",
+      "date": "2026-12-23",
+      "title": "CVE: GHSA-28fh-3wp4-rx6v - MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+      "content": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
     {
       "id": "news-eba8a247",
       "date": "2026-12-22",
@@ -448,6 +472,31 @@
       ]
     },
     {
+      "id": "news-8203ff02",
+      "date": "2026-12-22",
+      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+      "content": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "openai",
+        "critical"
+      ]
+    },
+    {
+      "id": "news-c38c0955",
+      "date": "2026-12-22",
+      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "content": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-b267f46a",
       "date": "2026-12-22",
       "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
@@ -464,30 +513,6 @@
       "date": "2026-12-22",
       "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
       "content": "<p>The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service.</p>\n<p>The post <a href=\"https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/\">Ivanti t",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-93f8d9ba",
-      "date": "2026-12-22",
-      "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code exec",
-      "content": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories tha",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-19292890",
-      "date": "2026-12-22",
-      "title": "CVE: GHSA-28fh-3wp4-rx6v - MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
-      "content": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -542,30 +567,6 @@
       "views": 0,
       "tags": [
         "anthropic",
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-a7957542",
-      "date": "2026-12-21",
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "content": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-0a5ca3e4",
-      "date": "2026-12-21",
-      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
-      "content": "<p>Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage.</p>\n<p>The post <a href=\"https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-s",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
         "moderate"
       ]
     }
