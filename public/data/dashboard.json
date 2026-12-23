@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23 13:32 UTC",
+  "lastUpdated": "2026-12-23 22:46 UTC",
   "companies": [
     {
       "id": "openai",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 40,
+      "probability": 44,
       "trend": {
-        "value": 0,
+        "value": 4,
         "direction": "up"
       },
       "riskLevel": "high",
       "riskFactors": 0,
-      "recentIncidents": 2,
+      "recentIncidents": 3,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -201,35 +201,35 @@
       {
         "name": "Mar",
         "openai": 704,
-        "anthropic": 320,
+        "anthropic": 352,
         "google-deepmind": 176,
         "meta-ai": 80
       },
       {
         "name": "Apr",
         "openai": 844,
-        "anthropic": 384,
+        "anthropic": 422,
         "google-deepmind": 211,
         "meta-ai": 96
       },
       {
         "name": "May",
         "openai": 985,
-        "anthropic": 448,
+        "anthropic": 492,
         "google-deepmind": 246,
         "meta-ai": 112
       },
       {
         "name": "Jun",
         "openai": 1126,
-        "anthropic": 512,
+        "anthropic": 563,
         "google-deepmind": 281,
         "meta-ai": 128
       },
       {
         "name": "Jul",
         "openai": 1267,
-        "anthropic": 576,
+        "anthropic": 633,
         "google-deepmind": 316,
         "meta-ai": 144
       }
@@ -238,35 +238,35 @@
       {
         "name": "Mar",
         "openai": 633,
-        "anthropic": 288,
+        "anthropic": 316,
         "google-deepmind": 158,
         "meta-ai": 72
       },
       {
         "name": "Apr",
         "openai": 756,
-        "anthropic": 344,
+        "anthropic": 378,
         "google-deepmind": 189,
         "meta-ai": 86
       },
       {
         "name": "May",
         "openai": 880,
-        "anthropic": 400,
+        "anthropic": 440,
         "google-deepmind": 220,
         "meta-ai": 100
       },
       {
         "name": "Jun",
         "openai": 1003,
-        "anthropic": 456,
+        "anthropic": 501,
         "google-deepmind": 250,
         "meta-ai": 114
       },
       {
         "name": "Jul",
         "openai": 1126,
-        "anthropic": 512,
+        "anthropic": 563,
         "google-deepmind": 281,
         "meta-ai": 128
       }
@@ -275,35 +275,35 @@
       {
         "name": "Mar",
         "openai": 352,
-        "anthropic": 160,
+        "anthropic": 176,
         "google-deepmind": 88,
         "meta-ai": 40
       },
       {
         "name": "Apr",
         "openai": 457,
-        "anthropic": 208,
+        "anthropic": 228,
         "google-deepmind": 114,
         "meta-ai": 52
       },
       {
         "name": "May",
         "openai": 563,
-        "anthropic": 256,
+        "anthropic": 281,
         "google-deepmind": 140,
         "meta-ai": 64
       },
       {
         "name": "Jun",
         "openai": 668,
-        "anthropic": 304,
+        "anthropic": 334,
         "google-deepmind": 167,
         "meta-ai": 76
       },
       {
         "name": "Jul",
         "openai": 774,
-        "anthropic": 352,
+        "anthropic": 387,
         "google-deepmind": 193,
         "meta-ai": 88
       }
@@ -312,35 +312,35 @@
       {
         "name": "Mar",
         "openai": 528,
-        "anthropic": 240,
+        "anthropic": 264,
         "google-deepmind": 132,
         "meta-ai": 60
       },
       {
         "name": "Apr",
         "openai": 651,
-        "anthropic": 296,
+        "anthropic": 325,
         "google-deepmind": 162,
         "meta-ai": 74
       },
       {
         "name": "May",
         "openai": 774,
-        "anthropic": 352,
+        "anthropic": 387,
         "google-deepmind": 193,
         "meta-ai": 88
       },
       {
         "name": "Jun",
         "openai": 897,
-        "anthropic": 408,
+        "anthropic": 448,
         "google-deepmind": 224,
         "meta-ai": 102
       },
       {
         "name": "Jul",
         "openai": 1020,
-        "anthropic": 464,
+        "anthropic": 510,
         "google-deepmind": 255,
         "meta-ai": 116
       }
@@ -385,6 +385,43 @@
   },
   "news": [
     {
+      "id": "news-76492edb",
+      "date": "2026-12-24",
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "content": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.\n\nIn total, OSS Scanner is estimated to have sent 85,077 vu",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "anthropic",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-fc38aa03",
+      "date": "2026-12-23",
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "content": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that gr",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-8f37e614",
+      "date": "2026-12-23",
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "content": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-b18ae30c",
       "date": "2026-12-23",
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
@@ -394,6 +431,18 @@
       "views": 0,
       "tags": [
         "critical"
+      ]
+    },
+    {
+      "id": "news-0deb1598",
+      "date": "2026-12-23",
+      "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+      "content": "<p>The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them.</p>\n<p>The post <a href=\"https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/\">Palo Alto Networks to buy offensive AI se",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
       ]
     },
     {
@@ -472,18 +521,6 @@
       ]
     },
     {
-      "id": "news-d54c3b52",
-      "date": "2026-12-22",
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "content": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
       "id": "news-8203ff02",
       "date": "2026-12-22",
       "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
@@ -530,43 +567,6 @@
       "views": 0,
       "tags": [
         "moderate"
-      ]
-    },
-    {
-      "id": "news-62efadc2",
-      "date": "2026-12-21",
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "content": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it.\n\nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An offic",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
-      ]
-    },
-    {
-      "id": "news-29951f0c",
-      "date": "2026-12-21",
-      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "content": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today.\n\nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up ",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-0dbd029c",
-      "date": "2026-12-21",
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "content": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday.\n\nThe clearest exposure is the API key that the Gemini CLI's test jobs use",
-      "category": "warning",
-      "impact": "Warning",
-      "views": 0,
-      "tags": [
-        "google-deepmind",
-        "warning"
       ]
     }
   ],
