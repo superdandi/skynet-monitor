@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23 05:46 UTC",
+  "lastUpdated": "2026-12-23 13:32 UTC",
   "companies": [
     {
       "id": "openai",
@@ -8,7 +8,7 @@
       "description": "Frontier AI research lab behind GPT and o-series models",
       "probability": 88,
       "trend": {
-        "value": 16,
+        "value": 0,
         "direction": "up"
       },
       "riskLevel": "critical",
@@ -385,6 +385,18 @@
   },
   "news": [
     {
+      "id": "news-b18ae30c",
+      "date": "2026-12-23",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "content": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
       "id": "news-93f8d9ba",
       "date": "2026-12-23",
       "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code exec",
@@ -409,10 +421,10 @@
       ]
     },
     {
-      "id": "news-eba8a247",
+      "id": "news-0d283605",
       "date": "2026-12-22",
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "content": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the",
+      "content": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -555,19 +567,6 @@
       "tags": [
         "google-deepmind",
         "warning"
-      ]
-    },
-    {
-      "id": "news-d67ecfa2",
-      "date": "2026-12-21",
-      "title": "Your Post-Quantum Migration Needs Five Deadlines",
-      "content": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027.\n\nBoth moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "anthropic",
-        "moderate"
       ]
     }
   ],
