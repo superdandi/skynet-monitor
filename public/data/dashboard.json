@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24 13:39 UTC",
+  "lastUpdated": "2026-12-24 22:42 UTC",
   "companies": [
     {
       "id": "openai",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 48,
+      "probability": 56,
       "trend": {
-        "value": 4,
+        "value": 8,
         "direction": "up"
       },
-      "riskLevel": "high",
-      "riskFactors": 0,
-      "recentIncidents": 4,
+      "riskLevel": "critical",
+      "riskFactors": 1,
+      "recentIncidents": 5,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -201,35 +201,35 @@
       {
         "name": "Mar",
         "openai": 704,
-        "anthropic": 384,
+        "anthropic": 448,
         "google-deepmind": 176,
         "meta-ai": 80
       },
       {
         "name": "Apr",
         "openai": 844,
-        "anthropic": 460,
+        "anthropic": 537,
         "google-deepmind": 211,
         "meta-ai": 96
       },
       {
         "name": "May",
         "openai": 985,
-        "anthropic": 537,
+        "anthropic": 627,
         "google-deepmind": 246,
         "meta-ai": 112
       },
       {
         "name": "Jun",
         "openai": 1126,
-        "anthropic": 614,
+        "anthropic": 716,
         "google-deepmind": 281,
         "meta-ai": 128
       },
       {
         "name": "Jul",
         "openai": 1267,
-        "anthropic": 691,
+        "anthropic": 806,
         "google-deepmind": 316,
         "meta-ai": 144
       }
@@ -238,35 +238,35 @@
       {
         "name": "Mar",
         "openai": 633,
-        "anthropic": 345,
+        "anthropic": 403,
         "google-deepmind": 158,
         "meta-ai": 72
       },
       {
         "name": "Apr",
         "openai": 756,
-        "anthropic": 412,
+        "anthropic": 481,
         "google-deepmind": 189,
         "meta-ai": 86
       },
       {
         "name": "May",
         "openai": 880,
-        "anthropic": 480,
+        "anthropic": 560,
         "google-deepmind": 220,
         "meta-ai": 100
       },
       {
         "name": "Jun",
         "openai": 1003,
-        "anthropic": 547,
+        "anthropic": 638,
         "google-deepmind": 250,
         "meta-ai": 114
       },
       {
         "name": "Jul",
         "openai": 1126,
-        "anthropic": 614,
+        "anthropic": 716,
         "google-deepmind": 281,
         "meta-ai": 128
       }
@@ -275,35 +275,35 @@
       {
         "name": "Mar",
         "openai": 352,
-        "anthropic": 192,
+        "anthropic": 224,
         "google-deepmind": 88,
         "meta-ai": 40
       },
       {
         "name": "Apr",
         "openai": 457,
-        "anthropic": 249,
+        "anthropic": 291,
         "google-deepmind": 114,
         "meta-ai": 52
       },
       {
         "name": "May",
         "openai": 563,
-        "anthropic": 307,
+        "anthropic": 358,
         "google-deepmind": 140,
         "meta-ai": 64
       },
       {
         "name": "Jun",
         "openai": 668,
-        "anthropic": 364,
+        "anthropic": 425,
         "google-deepmind": 167,
         "meta-ai": 76
       },
       {
         "name": "Jul",
         "openai": 774,
-        "anthropic": 422,
+        "anthropic": 492,
         "google-deepmind": 193,
         "meta-ai": 88
       }
@@ -312,35 +312,35 @@
       {
         "name": "Mar",
         "openai": 528,
-        "anthropic": 288,
+        "anthropic": 336,
         "google-deepmind": 132,
         "meta-ai": 60
       },
       {
         "name": "Apr",
         "openai": 651,
-        "anthropic": 355,
+        "anthropic": 414,
         "google-deepmind": 162,
         "meta-ai": 74
       },
       {
         "name": "May",
         "openai": 774,
-        "anthropic": 422,
+        "anthropic": 492,
         "google-deepmind": 193,
         "meta-ai": 88
       },
       {
         "name": "Jun",
         "openai": 897,
-        "anthropic": 489,
+        "anthropic": 571,
         "google-deepmind": 224,
         "meta-ai": 102
       },
       {
         "name": "Jul",
         "openai": 1020,
-        "anthropic": 556,
+        "anthropic": 649,
         "google-deepmind": 255,
         "meta-ai": 116
       }
@@ -385,6 +385,19 @@
   },
   "news": [
     {
+      "id": "news-c5694bdb",
+      "date": "2026-12-24",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "content": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.\n\nThe software company said",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "anthropic",
+        "critical"
+      ]
+    },
+    {
       "id": "news-eeca67dc",
       "date": "2026-12-24",
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -410,6 +423,18 @@
       ]
     },
     {
+      "id": "news-e84544c6",
+      "date": "2026-12-24",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "content": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
       "id": "news-fbbfe636",
       "date": "2026-12-24",
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
@@ -431,6 +456,18 @@
       "views": 0,
       "tags": [
         "anthropic",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-33f4fa41",
+      "date": "2026-12-24",
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "content": "<p>Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers.</p>\n<p>The post <a href=\"https://cyberscoop.com/exposed-server",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
         "moderate"
       ]
     },
@@ -530,43 +567,6 @@
         "openai",
         "anthropic",
         "google-deepmind",
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-a58cfb07",
-      "date": "2026-12-22",
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "content": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-8203ff02",
-      "date": "2026-12-22",
-      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-      "content": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "openai",
-        "critical"
-      ]
-    },
-    {
-      "id": "news-c38c0955",
-      "date": "2026-12-22",
-      "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-      "content": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
         "moderate"
       ]
     }
