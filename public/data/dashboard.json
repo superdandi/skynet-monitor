@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26 12:48 UTC",
+  "lastUpdated": "2026-12-26 21:38 UTC",
   "companies": [
     {
       "id": "openai",
@@ -385,6 +385,18 @@
   },
   "news": [
     {
+      "id": "news-5a10ee85",
+      "date": "2026-12-26",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "content": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-93f8d9ba",
       "date": "2026-12-26",
       "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code exec",
@@ -517,18 +529,6 @@
       "views": 0,
       "tags": [
         "moderate"
-      ]
-    },
-    {
-      "id": "news-b18ae30c",
-      "date": "2026-12-23",
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "content": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
       ]
     },
     {
