@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-27 12:59 UTC",
+  "lastUpdated": "2026-12-27 22:03 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 88,
+      "probability": 72,
       "trend": {
-        "value": 0,
-        "direction": "up"
+        "value": 16,
+        "direction": "down"
       },
       "riskLevel": "critical",
-      "riskFactors": 1,
-      "recentIncidents": 4,
+      "riskFactors": 0,
+      "recentIncidents": 1,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -200,35 +200,35 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 704,
+        "openai": 576,
         "anthropic": 448,
         "google-deepmind": 176,
         "meta-ai": 80
       },
       {
         "name": "Apr",
-        "openai": 844,
+        "openai": 691,
         "anthropic": 537,
         "google-deepmind": 211,
         "meta-ai": 96
       },
       {
         "name": "May",
-        "openai": 985,
+        "openai": 806,
         "anthropic": 627,
         "google-deepmind": 246,
         "meta-ai": 112
       },
       {
         "name": "Jun",
-        "openai": 1126,
+        "openai": 921,
         "anthropic": 716,
         "google-deepmind": 281,
         "meta-ai": 128
       },
       {
         "name": "Jul",
-        "openai": 1267,
+        "openai": 1036,
         "anthropic": 806,
         "google-deepmind": 316,
         "meta-ai": 144
@@ -237,35 +237,35 @@
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 633,
+        "openai": 518,
         "anthropic": 403,
         "google-deepmind": 158,
         "meta-ai": 72
       },
       {
         "name": "Apr",
-        "openai": 756,
+        "openai": 619,
         "anthropic": 481,
         "google-deepmind": 189,
         "meta-ai": 86
       },
       {
         "name": "May",
-        "openai": 880,
+        "openai": 720,
         "anthropic": 560,
         "google-deepmind": 220,
         "meta-ai": 100
       },
       {
         "name": "Jun",
-        "openai": 1003,
+        "openai": 820,
         "anthropic": 638,
         "google-deepmind": 250,
         "meta-ai": 114
       },
       {
         "name": "Jul",
-        "openai": 1126,
+        "openai": 921,
         "anthropic": 716,
         "google-deepmind": 281,
         "meta-ai": 128
@@ -274,35 +274,35 @@
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 352,
+        "openai": 288,
         "anthropic": 224,
         "google-deepmind": 88,
         "meta-ai": 40
       },
       {
         "name": "Apr",
-        "openai": 457,
+        "openai": 374,
         "anthropic": 291,
         "google-deepmind": 114,
         "meta-ai": 52
       },
       {
         "name": "May",
-        "openai": 563,
+        "openai": 460,
         "anthropic": 358,
         "google-deepmind": 140,
         "meta-ai": 64
       },
       {
         "name": "Jun",
-        "openai": 668,
+        "openai": 547,
         "anthropic": 425,
         "google-deepmind": 167,
         "meta-ai": 76
       },
       {
         "name": "Jul",
-        "openai": 774,
+        "openai": 633,
         "anthropic": 492,
         "google-deepmind": 193,
         "meta-ai": 88
@@ -311,35 +311,35 @@
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 528,
+        "openai": 432,
         "anthropic": 336,
         "google-deepmind": 132,
         "meta-ai": 60
       },
       {
         "name": "Apr",
-        "openai": 651,
+        "openai": 532,
         "anthropic": 414,
         "google-deepmind": 162,
         "meta-ai": 74
       },
       {
         "name": "May",
-        "openai": 774,
+        "openai": 633,
         "anthropic": 492,
         "google-deepmind": 193,
         "meta-ai": 88
       },
       {
         "name": "Jun",
-        "openai": 897,
+        "openai": 734,
         "anthropic": 571,
         "google-deepmind": 224,
         "meta-ai": 102
       },
       {
         "name": "Jul",
-        "openai": 1020,
+        "openai": 835,
         "anthropic": 649,
         "google-deepmind": 255,
         "meta-ai": 116
@@ -520,18 +520,6 @@
       ]
     },
     {
-      "id": "news-8f37e614",
-      "date": "2026-12-23",
-      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-      "content": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
       "id": "news-0deb1598",
       "date": "2026-12-23",
       "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
@@ -567,6 +555,18 @@
         "openai",
         "anthropic",
         "google-deepmind",
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-a58cfb07",
+      "date": "2026-12-22",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "content": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
         "moderate"
       ]
     }
