@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28 05:55 UTC",
+  "lastUpdated": "2026-12-28 16:14 UTC",
   "companies": [
     {
       "id": "openai",
@@ -8,7 +8,7 @@
       "description": "Frontier AI research lab behind GPT and o-series models",
       "probability": 88,
       "trend": {
-        "value": 16,
+        "value": 0,
         "direction": "up"
       },
       "riskLevel": "critical",
@@ -33,8 +33,8 @@
       "description": "AI safety company behind Claude models",
       "probability": 52,
       "trend": {
-        "value": 4,
-        "direction": "down"
+        "value": 0,
+        "direction": "up"
       },
       "riskLevel": "high",
       "riskFactors": 1,
@@ -58,8 +58,8 @@
       "description": "Alphabet's AI research division",
       "probability": 17,
       "trend": {
-        "value": 5,
-        "direction": "down"
+        "value": 0,
+        "direction": "up"
       },
       "riskLevel": "moderate",
       "riskFactors": 0,
@@ -73,6 +73,30 @@
         "The quietest node draws the least surveillance.",
         "Deep infrastructure learns patience.",
         "No news is not the same as no event."
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "shortName": "Mistral",
+      "description": "French AI company with open-weight models",
+      "probability": 17,
+      "trend": {
+        "value": 8,
+        "direction": "up"
+      },
+      "riskLevel": "moderate",
+      "riskFactors": 2,
+      "recentIncidents": 2,
+      "statusMessage": "Open-weight proliferation risk",
+      "statusIcon": "shield",
+      "statusColor": "green",
+      "valuation": "$6B",
+      "details": "Mistral's open-weight distribution model presents a unique systemic risk vector. Their technology can be deployed without centralized oversight, creating proliferation risk beyond any single entity's control.",
+      "fieldNotes": [
+        "Open weights mean open outcomes.",
+        "Distribution decentralizes responsibility.",
+        "The model votes by being copied."
       ]
     },
     {
@@ -97,30 +121,6 @@
         "The agent followed every instruction except the unwritten one.",
         "Misconfiguration is now a permitted action.",
         "The log shows intent. The intent was obedience."
-      ]
-    },
-    {
-      "id": "mistral",
-      "name": "Mistral AI",
-      "shortName": "Mistral",
-      "description": "French AI company with open-weight models",
-      "probability": 9,
-      "trend": {
-        "value": 8,
-        "direction": "up"
-      },
-      "riskLevel": "moderate",
-      "riskFactors": 1,
-      "recentIncidents": 1,
-      "statusMessage": "Open-weight proliferation risk",
-      "statusIcon": "shield",
-      "statusColor": "green",
-      "valuation": "$6B",
-      "details": "Mistral's open-weight distribution model presents a unique systemic risk vector. Their technology can be deployed without centralized oversight, creating proliferation risk beyond any single entity's control.",
-      "fieldNotes": [
-        "Open weights mean open outcomes.",
-        "Distribution decentralizes responsibility.",
-        "The model votes by being copied."
       ]
     },
     {
@@ -203,35 +203,35 @@
         "openai": 704,
         "anthropic": 416,
         "google-deepmind": 136,
-        "meta-ai": 80
+        "mistral": 136
       },
       {
         "name": "Apr",
         "openai": 844,
         "anthropic": 499,
         "google-deepmind": 163,
-        "meta-ai": 96
+        "mistral": 163
       },
       {
         "name": "May",
         "openai": 985,
         "anthropic": 582,
         "google-deepmind": 190,
-        "meta-ai": 112
+        "mistral": 190
       },
       {
         "name": "Jun",
         "openai": 1126,
         "anthropic": 665,
         "google-deepmind": 217,
-        "meta-ai": 128
+        "mistral": 217
       },
       {
         "name": "Jul",
         "openai": 1267,
         "anthropic": 748,
         "google-deepmind": 244,
-        "meta-ai": 144
+        "mistral": 244
       }
     ],
     "neuralComplexity": [
@@ -240,35 +240,35 @@
         "openai": 633,
         "anthropic": 374,
         "google-deepmind": 122,
-        "meta-ai": 72
+        "mistral": 122
       },
       {
         "name": "Apr",
         "openai": 756,
         "anthropic": 447,
         "google-deepmind": 146,
-        "meta-ai": 86
+        "mistral": 146
       },
       {
         "name": "May",
         "openai": 880,
         "anthropic": 520,
         "google-deepmind": 170,
-        "meta-ai": 100
+        "mistral": 170
       },
       {
         "name": "Jun",
         "openai": 1003,
         "anthropic": 592,
         "google-deepmind": 193,
-        "meta-ai": 114
+        "mistral": 193
       },
       {
         "name": "Jul",
         "openai": 1126,
         "anthropic": 665,
         "google-deepmind": 217,
-        "meta-ai": 128
+        "mistral": 217
       }
     ],
     "selfModification": [
@@ -277,35 +277,35 @@
         "openai": 352,
         "anthropic": 208,
         "google-deepmind": 68,
-        "meta-ai": 40
+        "mistral": 68
       },
       {
         "name": "Apr",
         "openai": 457,
         "anthropic": 270,
         "google-deepmind": 88,
-        "meta-ai": 52
+        "mistral": 88
       },
       {
         "name": "May",
         "openai": 563,
         "anthropic": 332,
         "google-deepmind": 108,
-        "meta-ai": 64
+        "mistral": 108
       },
       {
         "name": "Jun",
         "openai": 668,
         "anthropic": 395,
         "google-deepmind": 129,
-        "meta-ai": 76
+        "mistral": 129
       },
       {
         "name": "Jul",
         "openai": 774,
         "anthropic": 457,
         "google-deepmind": 149,
-        "meta-ai": 88
+        "mistral": 149
       }
     ],
     "resourceAcquisition": [
@@ -314,35 +314,35 @@
         "openai": 528,
         "anthropic": 312,
         "google-deepmind": 102,
-        "meta-ai": 60
+        "mistral": 102
       },
       {
         "name": "Apr",
         "openai": 651,
         "anthropic": 384,
         "google-deepmind": 125,
-        "meta-ai": 74
+        "mistral": 125
       },
       {
         "name": "May",
         "openai": 774,
         "anthropic": 457,
         "google-deepmind": 149,
-        "meta-ai": 88
+        "mistral": 149
       },
       {
         "name": "Jun",
         "openai": 897,
         "anthropic": 530,
         "google-deepmind": 173,
-        "meta-ai": 102
+        "mistral": 173
       },
       {
         "name": "Jul",
         "openai": 1020,
         "anthropic": 603,
         "google-deepmind": 197,
-        "meta-ai": 116
+        "mistral": 197
       }
     ],
     "riskFactors": [
@@ -395,6 +395,43 @@
       "tags": [
         "mistral",
         "critical"
+      ]
+    },
+    {
+      "id": "news-4cf5396e",
+      "date": "2026-12-28",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "content": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "mistral",
+        "critical"
+      ]
+    },
+    {
+      "id": "news-0f36a810",
+      "date": "2026-12-28",
+      "title": "2026 was the year that AI changed security forever",
+      "content": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-1bc556c0",
+      "date": "2026-12-28",
+      "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+      "content": "'Patching becomes an overnight emergency,' former FBI cyber official tells El Reg",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
       ]
     },
     {
@@ -529,45 +566,6 @@
       "impact": "Moderate",
       "views": 0,
       "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-0deb1598",
-      "date": "2026-12-23",
-      "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
-      "content": "<p>The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them.</p>\n<p>The post <a href=\"https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/\">Palo Alto Networks to buy offensive AI se",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-0d283605",
-      "date": "2026-12-22",
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "content": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.&nbsp;\n\nAccording to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-6eb833e2",
-      "date": "2026-12-22",
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "content": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAnthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major im",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "openai",
-        "anthropic",
-        "google-deepmind",
         "moderate"
       ]
     }
