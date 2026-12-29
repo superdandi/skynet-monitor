@@ -1,19 +1,19 @@
 {
-  "lastUpdated": "2026-12-29 01:43 UTC",
+  "lastUpdated": "2026-12-29 14:52 UTC",
   "companies": [
     {
       "id": "openai",
       "name": "OpenAI",
       "shortName": "OpenAI",
       "description": "Frontier AI research lab behind GPT and o-series models",
-      "probability": 92,
+      "probability": 88,
       "trend": {
         "value": 4,
-        "direction": "up"
+        "direction": "down"
       },
       "riskLevel": "critical",
       "riskFactors": 1,
-      "recentIncidents": 5,
+      "recentIncidents": 4,
       "statusMessage": "Autonomous breach capability confirmed",
       "statusIcon": "zap",
       "statusColor": "red",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 56,
+      "probability": 52,
       "trend": {
         "value": 4,
-        "direction": "up"
+        "direction": "down"
       },
-      "riskLevel": "critical",
+      "riskLevel": "high",
       "riskFactors": 1,
-      "recentIncidents": 5,
+      "recentIncidents": 4,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -56,14 +56,14 @@
       "name": "Google DeepMind",
       "shortName": "DeepMind",
       "description": "Alphabet's AI research division",
-      "probability": 21,
+      "probability": 17,
       "trend": {
         "value": 4,
-        "direction": "up"
+        "direction": "down"
       },
       "riskLevel": "moderate",
       "riskFactors": 0,
-      "recentIncidents": 2,
+      "recentIncidents": 1,
       "statusMessage": "Stable - no major security incidents",
       "statusIcon": "shield",
       "statusColor": "green",
@@ -200,148 +200,148 @@
     "computationalPower": [
       {
         "name": "Mar",
-        "openai": 736,
-        "anthropic": 448,
-        "google-deepmind": 168,
+        "openai": 704,
+        "anthropic": 416,
+        "google-deepmind": 136,
         "mistral": 136
       },
       {
         "name": "Apr",
-        "openai": 883,
-        "anthropic": 537,
-        "google-deepmind": 201,
+        "openai": 844,
+        "anthropic": 499,
+        "google-deepmind": 163,
         "mistral": 163
       },
       {
         "name": "May",
-        "openai": 1030,
-        "anthropic": 627,
-        "google-deepmind": 235,
+        "openai": 985,
+        "anthropic": 582,
+        "google-deepmind": 190,
         "mistral": 190
       },
       {
         "name": "Jun",
-        "openai": 1177,
-        "anthropic": 716,
-        "google-deepmind": 268,
+        "openai": 1126,
+        "anthropic": 665,
+        "google-deepmind": 217,
         "mistral": 217
       },
       {
         "name": "Jul",
-        "openai": 1324,
-        "anthropic": 806,
-        "google-deepmind": 302,
+        "openai": 1267,
+        "anthropic": 748,
+        "google-deepmind": 244,
         "mistral": 244
       }
     ],
     "neuralComplexity": [
       {
         "name": "Mar",
-        "openai": 662,
-        "anthropic": 403,
-        "google-deepmind": 151,
+        "openai": 633,
+        "anthropic": 374,
+        "google-deepmind": 122,
         "mistral": 122
       },
       {
         "name": "Apr",
-        "openai": 791,
-        "anthropic": 481,
-        "google-deepmind": 180,
+        "openai": 756,
+        "anthropic": 447,
+        "google-deepmind": 146,
         "mistral": 146
       },
       {
         "name": "May",
-        "openai": 920,
-        "anthropic": 560,
-        "google-deepmind": 210,
+        "openai": 880,
+        "anthropic": 520,
+        "google-deepmind": 170,
         "mistral": 170
       },
       {
         "name": "Jun",
-        "openai": 1048,
-        "anthropic": 638,
-        "google-deepmind": 239,
+        "openai": 1003,
+        "anthropic": 592,
+        "google-deepmind": 193,
         "mistral": 193
       },
       {
         "name": "Jul",
-        "openai": 1177,
-        "anthropic": 716,
-        "google-deepmind": 268,
+        "openai": 1126,
+        "anthropic": 665,
+        "google-deepmind": 217,
         "mistral": 217
       }
     ],
     "selfModification": [
       {
         "name": "Mar",
-        "openai": 368,
-        "anthropic": 224,
-        "google-deepmind": 84,
+        "openai": 352,
+        "anthropic": 208,
+        "google-deepmind": 68,
         "mistral": 68
       },
       {
         "name": "Apr",
-        "openai": 478,
-        "anthropic": 291,
-        "google-deepmind": 109,
+        "openai": 457,
+        "anthropic": 270,
+        "google-deepmind": 88,
         "mistral": 88
       },
       {
         "name": "May",
-        "openai": 588,
-        "anthropic": 358,
-        "google-deepmind": 134,
+        "openai": 563,
+        "anthropic": 332,
+        "google-deepmind": 108,
         "mistral": 108
       },
       {
         "name": "Jun",
-        "openai": 699,
-        "anthropic": 425,
-        "google-deepmind": 159,
+        "openai": 668,
+        "anthropic": 395,
+        "google-deepmind": 129,
         "mistral": 129
       },
       {
         "name": "Jul",
-        "openai": 809,
-        "anthropic": 492,
-        "google-deepmind": 184,
+        "openai": 774,
+        "anthropic": 457,
+        "google-deepmind": 149,
         "mistral": 149
       }
     ],
     "resourceAcquisition": [
       {
         "name": "Mar",
-        "openai": 552,
-        "anthropic": 336,
-        "google-deepmind": 126,
+        "openai": 528,
+        "anthropic": 312,
+        "google-deepmind": 102,
         "mistral": 102
       },
       {
         "name": "Apr",
-        "openai": 680,
-        "anthropic": 414,
-        "google-deepmind": 155,
+        "openai": 651,
+        "anthropic": 384,
+        "google-deepmind": 125,
         "mistral": 125
       },
       {
         "name": "May",
-        "openai": 809,
-        "anthropic": 492,
-        "google-deepmind": 184,
+        "openai": 774,
+        "anthropic": 457,
+        "google-deepmind": 149,
         "mistral": 149
       },
       {
         "name": "Jun",
-        "openai": 938,
-        "anthropic": 571,
-        "google-deepmind": 214,
+        "openai": 897,
+        "anthropic": 530,
+        "google-deepmind": 173,
         "mistral": 173
       },
       {
         "name": "Jul",
-        "openai": 1067,
-        "anthropic": 649,
-        "google-deepmind": 243,
+        "openai": 1020,
+        "anthropic": 603,
+        "google-deepmind": 197,
         "mistral": 197
       }
     ],
@@ -385,6 +385,54 @@
   },
   "news": [
     {
+      "id": "news-5c9216ec",
+      "date": "2026-12-29",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "content": "The intrusion attack no longer needs a person\n\nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning ",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-cece7920",
+      "date": "2026-12-29",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "content": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild.\n\nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical fu",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-0a993272",
+      "date": "2026-12-29",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "content": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defender",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-8c3105ea",
+      "date": "2026-12-29",
+      "title": "In 2027, the hardest part of remediation will be the fix itself",
+      "content": "<p>AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the real challenge for security teams in 2027.</p>\n<p>The post <a href=\"https://cyberscoop.com/2027-software-vulnerabilit",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-93f8d9ba",
       "date": "2026-12-29",
       "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code exec",
@@ -409,9 +457,9 @@
       ]
     },
     {
-      "id": "news-2d4b494c",
+      "id": "news-c907589d",
       "date": "2026-12-28",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "content": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers",
       "category": "critical",
       "impact": "Critical",
@@ -421,10 +469,10 @@
       ]
     },
     {
-      "id": "news-ba5060d2",
+      "id": "news-41591942",
       "date": "2026-12-28",
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "content": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts.\n\nThe activity, detailed",
+      "content": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways.\n\nThe activity, according to Lupovis, involved two different operators and",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -510,18 +558,6 @@
       ]
     },
     {
-      "id": "news-5a10ee85",
-      "date": "2026-12-26",
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "content": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
       "id": "news-c5694bdb",
       "date": "2026-12-24",
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
@@ -531,43 +567,6 @@
       "views": 0,
       "tags": [
         "anthropic",
-        "critical"
-      ]
-    },
-    {
-      "id": "news-eeca67dc",
-      "date": "2026-12-24",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "content": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure.\n\nAccording to JFrog, the campaign involves more than 40 systematically named rep",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-76492edb",
-      "date": "2026-12-24",
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "content": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026.\n\nIn total, OSS Scanner is estimated to have sent 85,077 vu",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "anthropic",
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-e84544c6",
-      "date": "2026-12-24",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "content": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
         "critical"
       ]
     }
