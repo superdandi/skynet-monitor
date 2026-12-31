@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31 14:18 UTC",
+  "lastUpdated": "2026-12-31 23:24 UTC",
   "companies": [
     {
       "id": "openai",
@@ -33,7 +33,7 @@
       "description": "AI safety company behind Claude models",
       "probability": 60,
       "trend": {
-        "value": 8,
+        "value": 0,
         "direction": "up"
       },
       "riskLevel": "critical",
@@ -58,7 +58,7 @@
       "description": "Alphabet's AI research division",
       "probability": 49,
       "trend": {
-        "value": 8,
+        "value": 0,
         "direction": "up"
       },
       "riskLevel": "high",
@@ -411,6 +411,44 @@
       ]
     },
     {
+      "id": "news-384dd560",
+      "date": "2026-12-31",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "content": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-804865f2",
+      "date": "2026-12-31",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "content": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "anthropic",
+        "google-deepmind",
+        "critical"
+      ]
+    },
+    {
+      "id": "news-172e6027",
+      "date": "2026-12-31",
+      "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "content": "Sorry, security teams: You've got a lot of work to do",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-6226f9cc",
       "date": "2026-12-31",
       "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
@@ -530,43 +568,6 @@
       "views": 0,
       "tags": [
         "moderate"
-      ]
-    },
-    {
-      "id": "news-211b0355",
-      "date": "2026-12-29",
-      "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
-      "content": "<p>Attackers in the holiday heist made off with copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google said.</p>\n<p>The post <a href=\"https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/\">Hackers made off with Google’s AI code, company says in",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "google-deepmind",
-        "critical"
-      ]
-    },
-    {
-      "id": "news-8c3105ea",
-      "date": "2026-12-29",
-      "title": "In 2027, the hardest part of remediation will be the fix itself",
-      "content": "<p>AI is accelerating the discovery of software flaws, but fixing them inside interconnected dependencies and rapidly growing AI model supply chains will pose the real challenge for security teams in 2027.</p>\n<p>The post <a href=\"https://cyberscoop.com/2027-software-vulnerabilit",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-c907589d",
-      "date": "2026-12-28",
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "content": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
       ]
     }
   ],
