@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31 05:58 UTC",
+  "lastUpdated": "2026-12-31 14:18 UTC",
   "companies": [
     {
       "id": "openai",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 52,
+      "probability": 60,
       "trend": {
-        "value": 4,
-        "direction": "down"
+        "value": 8,
+        "direction": "up"
       },
-      "riskLevel": "high",
-      "riskFactors": 1,
-      "recentIncidents": 4,
+      "riskLevel": "critical",
+      "riskFactors": 2,
+      "recentIncidents": 5,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -56,14 +56,14 @@
       "name": "Google DeepMind",
       "shortName": "DeepMind",
       "description": "Alphabet's AI research division",
-      "probability": 41,
+      "probability": 49,
       "trend": {
-        "value": 0,
+        "value": 8,
         "direction": "up"
       },
       "riskLevel": "high",
-      "riskFactors": 3,
-      "recentIncidents": 4,
+      "riskFactors": 4,
+      "recentIncidents": 5,
       "statusMessage": "Stable - no major security incidents",
       "statusIcon": "shield",
       "statusColor": "green",
@@ -201,36 +201,36 @@
       {
         "name": "Mar",
         "openai": 704,
-        "anthropic": 416,
-        "google-deepmind": 328,
+        "anthropic": 480,
+        "google-deepmind": 392,
         "meta-ai": 80
       },
       {
         "name": "Apr",
         "openai": 844,
-        "anthropic": 499,
-        "google-deepmind": 393,
+        "anthropic": 576,
+        "google-deepmind": 470,
         "meta-ai": 96
       },
       {
         "name": "May",
         "openai": 985,
-        "anthropic": 582,
-        "google-deepmind": 459,
+        "anthropic": 672,
+        "google-deepmind": 548,
         "meta-ai": 112
       },
       {
         "name": "Jun",
         "openai": 1126,
-        "anthropic": 665,
-        "google-deepmind": 524,
+        "anthropic": 768,
+        "google-deepmind": 627,
         "meta-ai": 128
       },
       {
         "name": "Jul",
         "openai": 1267,
-        "anthropic": 748,
-        "google-deepmind": 590,
+        "anthropic": 864,
+        "google-deepmind": 705,
         "meta-ai": 144
       }
     ],
@@ -238,36 +238,36 @@
       {
         "name": "Mar",
         "openai": 633,
-        "anthropic": 374,
-        "google-deepmind": 295,
+        "anthropic": 432,
+        "google-deepmind": 352,
         "meta-ai": 72
       },
       {
         "name": "Apr",
         "openai": 756,
-        "anthropic": 447,
-        "google-deepmind": 352,
+        "anthropic": 516,
+        "google-deepmind": 421,
         "meta-ai": 86
       },
       {
         "name": "May",
         "openai": 880,
-        "anthropic": 520,
-        "google-deepmind": 410,
+        "anthropic": 600,
+        "google-deepmind": 490,
         "meta-ai": 100
       },
       {
         "name": "Jun",
         "openai": 1003,
-        "anthropic": 592,
-        "google-deepmind": 467,
+        "anthropic": 684,
+        "google-deepmind": 558,
         "meta-ai": 114
       },
       {
         "name": "Jul",
         "openai": 1126,
-        "anthropic": 665,
-        "google-deepmind": 524,
+        "anthropic": 768,
+        "google-deepmind": 627,
         "meta-ai": 128
       }
     ],
@@ -275,36 +275,36 @@
       {
         "name": "Mar",
         "openai": 352,
-        "anthropic": 208,
-        "google-deepmind": 164,
+        "anthropic": 240,
+        "google-deepmind": 196,
         "meta-ai": 40
       },
       {
         "name": "Apr",
         "openai": 457,
-        "anthropic": 270,
-        "google-deepmind": 213,
+        "anthropic": 312,
+        "google-deepmind": 254,
         "meta-ai": 52
       },
       {
         "name": "May",
         "openai": 563,
-        "anthropic": 332,
-        "google-deepmind": 262,
+        "anthropic": 384,
+        "google-deepmind": 313,
         "meta-ai": 64
       },
       {
         "name": "Jun",
         "openai": 668,
-        "anthropic": 395,
-        "google-deepmind": 311,
+        "anthropic": 456,
+        "google-deepmind": 372,
         "meta-ai": 76
       },
       {
         "name": "Jul",
         "openai": 774,
-        "anthropic": 457,
-        "google-deepmind": 360,
+        "anthropic": 528,
+        "google-deepmind": 431,
         "meta-ai": 88
       }
     ],
@@ -312,36 +312,36 @@
       {
         "name": "Mar",
         "openai": 528,
-        "anthropic": 312,
-        "google-deepmind": 245,
+        "anthropic": 360,
+        "google-deepmind": 294,
         "meta-ai": 60
       },
       {
         "name": "Apr",
         "openai": 651,
-        "anthropic": 384,
-        "google-deepmind": 303,
+        "anthropic": 444,
+        "google-deepmind": 362,
         "meta-ai": 74
       },
       {
         "name": "May",
         "openai": 774,
-        "anthropic": 457,
-        "google-deepmind": 360,
+        "anthropic": 528,
+        "google-deepmind": 431,
         "meta-ai": 88
       },
       {
         "name": "Jun",
         "openai": 897,
-        "anthropic": 530,
-        "google-deepmind": 418,
+        "anthropic": 612,
+        "google-deepmind": 499,
         "meta-ai": 102
       },
       {
         "name": "Jul",
         "openai": 1020,
-        "anthropic": 603,
-        "google-deepmind": 475,
+        "anthropic": 696,
+        "google-deepmind": 568,
         "meta-ai": 116
       }
     ],
@@ -385,10 +385,36 @@
   },
   "news": [
     {
+      "id": "news-dc3e4914",
+      "date": "2026-12-31",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "content": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week.\n\nThe AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar w",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "anthropic",
+        "google-deepmind",
+        "critical"
+      ]
+    },
+    {
       "id": "news-d57e6058",
       "date": "2026-12-31",
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
       "content": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to b",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-6226f9cc",
+      "date": "2026-12-31",
+      "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+      "content": "<p>AI has compressed vulnerability weaponization from 60 days to under an hour, turning aging, unpatchable legacy hardware—and the delayed shift to post-quantum encryption—into the defining cyber risk of the era</p>\n<p>The post <a href=\"https://cyberscoop.com/ai-velocity-gap-lega",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -536,30 +562,6 @@
       "date": "2026-12-28",
       "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "content": "Cover up the first half of a few stories this week and try to guess how the attackers got in.\n\nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers",
-      "category": "critical",
-      "impact": "Critical",
-      "views": 0,
-      "tags": [
-        "critical"
-      ]
-    },
-    {
-      "id": "news-41591942",
-      "date": "2026-12-28",
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "content": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways.\n\nThe activity, according to Lupovis, involved two different operators and",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-018cbdf2",
-      "date": "2026-12-28",
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "content": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity.\n\nThe incident, which took place on December 24, 2026, involved backdoored versions 1.1.",
       "category": "critical",
       "impact": "Critical",
       "views": 0,
