@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30 23:28 UTC",
+  "lastUpdated": "2026-12-31 05:58 UTC",
   "companies": [
     {
       "id": "openai",
@@ -31,14 +31,14 @@
       "name": "Anthropic",
       "shortName": "Anthropic",
       "description": "AI safety company behind Claude models",
-      "probability": 56,
+      "probability": 52,
       "trend": {
-        "value": 0,
-        "direction": "up"
+        "value": 4,
+        "direction": "down"
       },
-      "riskLevel": "critical",
+      "riskLevel": "high",
       "riskFactors": 1,
-      "recentIncidents": 5,
+      "recentIncidents": 4,
       "statusMessage": "CNVDB labeled Claude Code as 'backdoor'",
       "statusIcon": "alert-triangle",
       "statusColor": "amber",
@@ -201,35 +201,35 @@
       {
         "name": "Mar",
         "openai": 704,
-        "anthropic": 448,
+        "anthropic": 416,
         "google-deepmind": 328,
         "meta-ai": 80
       },
       {
         "name": "Apr",
         "openai": 844,
-        "anthropic": 537,
+        "anthropic": 499,
         "google-deepmind": 393,
         "meta-ai": 96
       },
       {
         "name": "May",
         "openai": 985,
-        "anthropic": 627,
+        "anthropic": 582,
         "google-deepmind": 459,
         "meta-ai": 112
       },
       {
         "name": "Jun",
         "openai": 1126,
-        "anthropic": 716,
+        "anthropic": 665,
         "google-deepmind": 524,
         "meta-ai": 128
       },
       {
         "name": "Jul",
         "openai": 1267,
-        "anthropic": 806,
+        "anthropic": 748,
         "google-deepmind": 590,
         "meta-ai": 144
       }
@@ -238,35 +238,35 @@
       {
         "name": "Mar",
         "openai": 633,
-        "anthropic": 403,
+        "anthropic": 374,
         "google-deepmind": 295,
         "meta-ai": 72
       },
       {
         "name": "Apr",
         "openai": 756,
-        "anthropic": 481,
+        "anthropic": 447,
         "google-deepmind": 352,
         "meta-ai": 86
       },
       {
         "name": "May",
         "openai": 880,
-        "anthropic": 560,
+        "anthropic": 520,
         "google-deepmind": 410,
         "meta-ai": 100
       },
       {
         "name": "Jun",
         "openai": 1003,
-        "anthropic": 638,
+        "anthropic": 592,
         "google-deepmind": 467,
         "meta-ai": 114
       },
       {
         "name": "Jul",
         "openai": 1126,
-        "anthropic": 716,
+        "anthropic": 665,
         "google-deepmind": 524,
         "meta-ai": 128
       }
@@ -275,35 +275,35 @@
       {
         "name": "Mar",
         "openai": 352,
-        "anthropic": 224,
+        "anthropic": 208,
         "google-deepmind": 164,
         "meta-ai": 40
       },
       {
         "name": "Apr",
         "openai": 457,
-        "anthropic": 291,
+        "anthropic": 270,
         "google-deepmind": 213,
         "meta-ai": 52
       },
       {
         "name": "May",
         "openai": 563,
-        "anthropic": 358,
+        "anthropic": 332,
         "google-deepmind": 262,
         "meta-ai": 64
       },
       {
         "name": "Jun",
         "openai": 668,
-        "anthropic": 425,
+        "anthropic": 395,
         "google-deepmind": 311,
         "meta-ai": 76
       },
       {
         "name": "Jul",
         "openai": 774,
-        "anthropic": 492,
+        "anthropic": 457,
         "google-deepmind": 360,
         "meta-ai": 88
       }
@@ -312,35 +312,35 @@
       {
         "name": "Mar",
         "openai": 528,
-        "anthropic": 336,
+        "anthropic": 312,
         "google-deepmind": 245,
         "meta-ai": 60
       },
       {
         "name": "Apr",
         "openai": 651,
-        "anthropic": 414,
+        "anthropic": 384,
         "google-deepmind": 303,
         "meta-ai": 74
       },
       {
         "name": "May",
         "openai": 774,
-        "anthropic": 492,
+        "anthropic": 457,
         "google-deepmind": 360,
         "meta-ai": 88
       },
       {
         "name": "Jun",
         "openai": 897,
-        "anthropic": 571,
+        "anthropic": 530,
         "google-deepmind": 418,
         "meta-ai": 102
       },
       {
         "name": "Jul",
         "openai": 1020,
-        "anthropic": 649,
+        "anthropic": 603,
         "google-deepmind": 475,
         "meta-ai": 116
       }
@@ -385,6 +385,42 @@
   },
   "news": [
     {
+      "id": "news-d57e6058",
+      "date": "2026-12-31",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "content": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public.\n\nThe activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to b",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-93f8d9ba",
+      "date": "2026-12-31",
+      "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code exec",
+      "content": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories tha",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-19292890",
+      "date": "2026-12-31",
+      "title": "CVE: GHSA-28fh-3wp4-rx6v - MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+      "content": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-7a8eacca",
       "date": "2026-12-30",
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -402,30 +438,6 @@
       "date": "2026-12-30",
       "title": "How AI can help federal cyber defenders outpace adversaries",
       "content": "<p>Federal security teams can use AI to piece together evidence across fragmented systems, helping agencies contain AI-enabled intrusions quickly without unnecessarily shutting down critical government services.</p>\n<p>The post <a href=\"https://cyberscoop.com/ai-federal-cyber-def",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-93f8d9ba",
-      "date": "2026-12-30",
-      "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code exec",
-      "content": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories tha",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-19292890",
-      "date": "2026-12-30",
-      "title": "CVE: GHSA-28fh-3wp4-rx6v - MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
-      "content": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
@@ -553,21 +565,6 @@
       "views": 0,
       "tags": [
         "critical"
-      ]
-    },
-    {
-      "id": "news-900affa4",
-      "date": "2026-12-28",
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "content": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI.\n\nTo that end, the company has update",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "openai",
-        "anthropic",
-        "google-deepmind",
-        "moderate"
       ]
     }
   ],
