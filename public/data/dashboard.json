@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31 23:24 UTC",
+  "lastUpdated": "2027-01-01 06:27 UTC",
   "companies": [
     {
       "id": "openai",
@@ -385,6 +385,42 @@
   },
   "news": [
     {
+      "id": "news-d79e6baf",
+      "date": "2027-01-01",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "content": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing",
+      "category": "critical",
+      "impact": "Critical",
+      "views": 0,
+      "tags": [
+        "critical"
+      ]
+    },
+    {
+      "id": "news-93f8d9ba",
+      "date": "2027-01-01",
+      "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code exec",
+      "content": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories tha",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
+      "id": "news-19292890",
+      "date": "2027-01-01",
+      "title": "CVE: GHSA-28fh-3wp4-rx6v - MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
+      "content": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace",
+      "category": "moderate",
+      "impact": "Moderate",
+      "views": 0,
+      "tags": [
+        "moderate"
+      ]
+    },
+    {
       "id": "news-dc3e4914",
       "date": "2026-12-31",
       "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -461,30 +497,6 @@
       ]
     },
     {
-      "id": "news-93f8d9ba",
-      "date": "2026-12-31",
-      "title": "CVE: GHSA-p9cj-vqc4-6qf6 - Transformers: serve model-pin bypass allows arbitrary model loading and conditional code exec",
-      "content": "Hugging Face Transformers before 5.25.0 fails to enforce the force_model pin in the serve command's /load_model and /v1/audio/transcriptions handlers, allowing unauthenticated clients to load arbitrary models. Attackers can load arbitrary local directories or Hub repositories tha",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-19292890",
-      "date": "2026-12-31",
-      "title": "CVE: GHSA-28fh-3wp4-rx6v - MLflow has authorization bypass through writable mlflow.artifactLocation trace tag",
-      "content": "MLflow from 3.7.0 before 3.18.0 contains an authorization bypass vulnerability that allows authenticated users to read trace data from unauthorized experiments by overwriting the mlflow.artifactLocation trace tag. Attackers can use set-trace-tag endpoints to point their own trace",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
       "id": "news-7a8eacca",
       "date": "2026-12-30",
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
@@ -551,18 +563,6 @@
       "date": "2026-12-29",
       "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
       "content": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defender",
-      "category": "moderate",
-      "impact": "Moderate",
-      "views": 0,
-      "tags": [
-        "moderate"
-      ]
-    },
-    {
-      "id": "news-20b88a0c",
-      "date": "2026-12-29",
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "content": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
       "category": "moderate",
       "impact": "Moderate",
       "views": 0,
